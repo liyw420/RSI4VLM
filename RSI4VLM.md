@@ -100,6 +100,27 @@ A 组比较测试时如何利用先前解答、投票或参数更新。B 组研�
 
 完整报告包含逐轮、逐题数据及后续对照命令。报告中的脚本链接和日志路径沿用原实验目录，本仓库仅收录报告。
 
+<a id="vlm-results"></a>
+
+### 4.2 多模态实验结果（Results）
+
+| Backbone     | Method         | MathVerse | Geometry3K | MathVista | WeMath | MathVision | MMK12 | LogicVista | MMMU |
+| ------------ | -------------- | --------: | ---------: | --------: | -----: | ---------: | ----: | ---------: | ---: |
+| Qwen3-VL-2B  | Base           |           |            |           |        |            |       |            |      |
+|              | TTRL           |           |            |           |        |            |       |            |      |
+|              | TTRV           |           |            |           |        |            |       |            |      |
+|              | TTPO           |           |            |           |        |            |       |            |      |
+|              | In-Context RSI |           |            |           |        |            |       |            |      |
+|              | In-Weight RSI  |           |            |           |        |            |       |            |      |
+|              | Ours           |           |            |           |        |            |       |            |      |
+| InternVL3-1B | Base           |           |            |           |        |            |       |            |      |
+|              | TTRL           |           |            |           |        |            |       |            |      |
+|              | TTRV           |           |            |           |        |            |       |            |      |
+|              | TTPO           |           |            |           |        |            |       |            |      |
+|              | In-Context RSI |           |            |           |        |            |       |            |      |
+|              | In-Weight RSI  |           |            |           |        |            |       |            |      |
+|              | Ours           |           |            |           |        |            |       |            |      |
+
 <a id="reading"></a>
 
 ## 5. 论文阅读笔记
