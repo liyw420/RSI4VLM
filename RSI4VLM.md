@@ -144,12 +144,11 @@ A 组比较测试时如何利用先前解答、投票或参数更新。B 组研�
 
 | Backbone     | Method         | MathVerse | Geometry3K | MathVista | WeMath | MathVision | MMK12 | LogicVista | MMMU |
 | ------------ | -------------- | --------: | ---------: | --------: | -----: | ---------: | ----: | ---------: | ---: |
-| Qwen3-VL-2B  | Base           | 63.33% |            |           |        |            |       |            |      |
+| Qwen3-VL-2B  | Base           |           |            |           |        |            |       |            |      |
 |              | TTRL           |           |            |           |        |            |       |            |      |
 |              | TTRV           |           |            |           |        |            |       |            |      |
 |              | TTPO           |           |            |           |        |            |       |            |      |
-|              | Independent Sampling | 60.42% |            |           |        |            |       |            |      |
-|              | In-Context RSI | **71.25%** |            |           |        |            |       |            |      |
+|              | In-Context RSI |           |            |           |        |            |       |            |      |
 |              | In-Weight RSI  |           |            |           |        |            |       |            |      |
 |              | Ours           |           |            |           |        |            |       |            |      |
 | InternVL3-1B | Base           |           |            |           |        |            |       |            |      |
