@@ -74,7 +74,7 @@ A 组比较测试时如何利用先前解答、投票或参数更新。B 组研�
 
 ## 4. 实验记录
 
-### 4.1 TT-RSI 文本复现 · AIME26
+### 4.1.1 TT-RSI 文本复现 · AIME26
 
 [完整实验报告（2026-12-25）](./results/AIME26_Qwen3-1.7B_Report_zh.md) · [TT-RSI 上游代码](https://github.com/uanu2002/TT-RSI) · [论文表 1](https://arxiv.org/html/2611.30965v1#S4.T1)
 
