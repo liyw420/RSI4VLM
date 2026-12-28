@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" width="1040" height="480" role="img" aria-labelledby="title desc">
+<title id="title">各策略逐轮准确率</title><desc id="desc">以题为单位等权平均，每题 12 条链。首轮三组共享 B，无效计错。</desc>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="Inter,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="38" y="48" text-anchor="start" font-size="26" font-weight="700" fill="#122E42">各策略逐轮准确率</text>
+<text x="38" y="80" text-anchor="start" font-size="17" font-weight="400" fill="#4B6172">以题为单位等权平均，每题 12 条链。首轮三组共享 B，无效计错。</text>
+<line x1="506" y1="40" x2="542" y2="40" stroke="#006B63" stroke-width="4" stroke-dasharray="none"/>
+<text x="551" y="46" text-anchor="start" font-size="17" font-weight="600" fill="#006B63">R  递归</text>
+<line x1="679" y1="40" x2="715" y2="40" stroke="#BF501A" stroke-width="4" stroke-dasharray="9 4"/>
+<text x="724" y="46" text-anchor="start" font-size="17" font-weight="600" fill="#BF501A">I  独立采样</text>
+<line x1="852" y1="40" x2="888" y2="40" stroke="#6153AD" stroke-width="4" stroke-dasharray="3 4"/>
+<text x="897" y="46" text-anchor="start" font-size="17" font-weight="600" fill="#6153AD">T  仅重试</text>
+<text x="38" y="128" text-anchor="start" font-size="18" font-weight="600" fill="#122E42">准确率</text>
+<text x="97" y="413" text-anchor="end" font-size="16" font-weight="400" fill="#4B6172">50%</text>
+<line x1="111" y1="407" x2="964" y2="407" stroke="#DBE3E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="97" y="361.4" text-anchor="end" font-size="16" font-weight="400" fill="#4B6172">52%</text>
+<line x1="111" y1="355.4" x2="964" y2="355.4" stroke="#DBE3E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="97" y="309.8" text-anchor="end" font-size="16" font-weight="400" fill="#4B6172">54%</text>
+<line x1="111" y1="303.8" x2="964" y2="303.8" stroke="#DBE3E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="97" y="258.2" text-anchor="end" font-size="16" font-weight="400" fill="#4B6172">56%</text>
+<line x1="111" y1="252.2" x2="964" y2="252.2" stroke="#DBE3E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="97" y="206.6" text-anchor="end" font-size="16" font-weight="400" fill="#4B6172">58%</text>
+<line x1="111" y1="200.6" x2="964" y2="200.6" stroke="#DBE3E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="97" y="155" text-anchor="end" font-size="16" font-weight="400" fill="#4B6172">60%</text>
+<line x1="111" y1="149" x2="964" y2="149" stroke="#DBE3E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="116" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">1</text>
+<text x="200" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">2</text>
+<text x="284" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">3</text>
+<text x="368" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">4</text>
+<text x="452" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">5</text>
+<text x="536" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">6</text>
+<text x="620" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">7</text>
+<text x="704" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">8</text>
+<text x="788" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">9</text>
+<text x="872" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">10</text>
+<text x="956" y="438" text-anchor="middle" font-size="17" font-weight="400" fill="#4B6172">11</text>
+<text x="1002" y="438" text-anchor="end" font-size="17" font-weight="400" fill="#4B6172">轮</text>
+<line x1="116" y1="299.5" x2="200" y2="256.5" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="200" y1="256.5" x2="284" y2="202.75" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="284" y1="202.75" x2="368" y2="245.75" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="368" y1="245.75" x2="452" y2="213.5" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="452" y1="213.5" x2="536" y2="224.25" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="536" y1="224.25" x2="620" y2="213.5" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="620" y1="213.5" x2="704" y2="213.5" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="704" y1="213.5" x2="788" y2="213.5" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="788" y1="213.5" x2="872" y2="213.5" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="872" y1="213.5" x2="956" y2="213.5" stroke="#006B63" stroke-width="3.5" stroke-dasharray="none"/>
+<line x1="116" y1="299.5" x2="200" y2="321" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="200" y1="321" x2="284" y2="288.75" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="284" y1="288.75" x2="368" y2="321" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="368" y1="321" x2="452" y2="299.5" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="452" y1="299.5" x2="536" y2="288.75" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="536" y1="288.75" x2="620" y2="331.75" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="620" y1="331.75" x2="704" y2="267.25" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="704" y1="267.25" x2="788" y2="245.75" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="788" y1="245.75" x2="872" y2="278" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="872" y1="278" x2="956" y2="213.5" stroke="#BF501A" stroke-width="3.5" stroke-dasharray="9 4"/>
+<line x1="116" y1="299.5" x2="200" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<line x1="200" y1="235" x2="284" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<line x1="284" y1="235" x2="368" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<line x1="368" y1="235" x2="452" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<line x1="452" y1="235" x2="536" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<line x1="536" y1="235" x2="620" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<line x1="620" y1="235" x2="704" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<line x1="704" y1="235" x2="788" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<line x1="788" y1="235" x2="872" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<line x1="872" y1="235" x2="956" y2="235" stroke="#6153AD" stroke-width="3.5" stroke-dasharray="3 4"/>
+<circle cx="116" cy="299.5" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 1 轮 · 54.17%</title></circle>
+<circle cx="200" cy="256.5" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 2 轮 · 55.83%</title></circle>
+<circle cx="284" cy="202.75" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 3 轮 · 57.92%</title></circle>
+<circle cx="368" cy="245.75" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 4 轮 · 56.25%</title></circle>
+<circle cx="452" cy="213.5" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 5 轮 · 57.50%</title></circle>
+<circle cx="536" cy="224.25" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 6 轮 · 57.08%</title></circle>
+<circle cx="620" cy="213.5" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 7 轮 · 57.50%</title></circle>
+<circle cx="704" cy="213.5" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 8 轮 · 57.50%</title></circle>
+<circle cx="788" cy="213.5" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 9 轮 · 57.50%</title></circle>
+<circle cx="872" cy="213.5" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 10 轮 · 57.50%</title></circle>
+<circle cx="956" cy="213.5" r="7.5" fill="#006B63" stroke="white" stroke-width="1"><title>R · 第 11 轮 · 57.50%</title></circle>
+<rect x="111" y="294.5" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 1 轮 · 54.17%</title></rect>
+<rect x="195" y="316" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 2 轮 · 53.33%</title></rect>
+<rect x="279" y="283.75" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 3 轮 · 54.58%</title></rect>
+<rect x="363" y="316" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 4 轮 · 53.33%</title></rect>
+<rect x="447" y="294.5" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 5 轮 · 54.17%</title></rect>
+<rect x="531" y="283.75" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 6 轮 · 54.58%</title></rect>
+<rect x="615" y="326.75" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 7 轮 · 52.92%</title></rect>
+<rect x="699" y="262.25" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 8 轮 · 55.42%</title></rect>
+<rect x="783" y="240.75" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 9 轮 · 56.25%</title></rect>
+<rect x="867" y="273" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 10 轮 · 55.00%</title></rect>
+<rect x="951" y="208.5" width="10" height="10" fill="#BF501A" stroke="white" stroke-width="1"><title>I · 第 11 轮 · 57.50%</title></rect>
+<path d="M116 295.5 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 1 轮 · 54.17%</title></path>
+<path d="M200 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 2 轮 · 56.67%</title></path>
+<path d="M284 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 3 轮 · 56.67%</title></path>
+<path d="M368 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 4 轮 · 56.67%</title></path>
+<path d="M452 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 5 轮 · 56.67%</title></path>
+<path d="M536 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 6 轮 · 56.67%</title></path>
+<path d="M620 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 7 轮 · 56.67%</title></path>
+<path d="M704 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 8 轮 · 56.67%</title></path>
+<path d="M788 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 9 轮 · 56.67%</title></path>
+<path d="M872 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 10 轮 · 56.67%</title></path>
+<path d="M956 231 l4 4 -4 4 -4 -4 Z" fill="#6153AD" stroke="white" stroke-width="1"><title>T · 第 11 轮 · 56.67%</title></path>
+</g></svg>

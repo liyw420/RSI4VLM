@@ -1,0 +1,5 @@
+comparison,unit,estimate,lo,hi,resamples,seed,problems,chains_per_problem,method,rng
+R-I,pp,0.0,-7.083333333333333,6.666666666666667,10000,42,20,12,paired_problem_percentile_linear,python_random_randrange
+R-B,pp,3.3333333333333335,0.0,6.666666666666667,10000,42,20,12,paired_problem_percentile_linear,python_random_randrange
+R-T,pp,0.8333333333333334,-2.0833333333333335,3.75,10000,42,20,12,paired_problem_percentile_linear,python_random_randrange
+slope,pp/round,0.11363636363636363,-0.30808080808080807,0.5303030303030303,10000,42,20,12,paired_problem_percentile_linear,python_random_randrange
