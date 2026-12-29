@@ -1,6 +1,14 @@
 # Geometry3K · 分题与逐链诊断附录
 
-[完整实验报告](Geometry3K_error_audit_zh.md)　·　[项目第 4.2.2 节](../../RSI4VLM.md#rq1-geometry3k)　·　[逐题总图](figures/overview.svg)
+[完整实验报告](Geometry3K_error_audit_zh.md)　·　[逐题结果与错因分析](Geometry3K_error_audit_zh.md#per-question)　·　[项目第 4.2.2 节](../../RSI4VLM.md#rq1-geometry3k)　·　[逐题总图](figures/overview.svg)
+
+## 逐题结果
+
+**一半以上的错选集中在 5 道题。** 2959、2907、2945、2538、2703 题合计错选 533 次，占全部 1,010 次有效错选的 52.77%。其中错选最多的 2959 题只触发 2 次强制收尾。2496 题触发收尾最多，87 次中有 62 次选对。
+
+![Geometry3K 第 2–11 轮逐题错选与强制收尾](figures/per_question_errors.svg)
+
+[查看 20 题明细表、逐链案例和双类错误证据](Geometry3K_error_audit_zh.md#per-question)　·　[逐题统计 CSV](tables/per_question_r.csv)
 
 ## 如何查阅
 

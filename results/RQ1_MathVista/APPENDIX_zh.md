@@ -1,6 +1,14 @@
 # MathVista · 分题与逐链诊断附录
 
-[完整实验报告](MathVista_RQ1_zh.md)　·　[项目第 4.2.3 节](../../RSI4VLM.md#rq1-mathvista)　·　[逐题总图](figures/overview.svg)
+[完整实验报告](MathVista_RQ1_zh.md)　·　[逐题结果与错因分析](MathVista_RQ1_zh.md#per-question)　·　[项目第 4.2.3 节](../../RSI4VLM.md#rq1-mathvista)　·　[逐题总图](figures/overview.svg)
+
+## 逐题结果
+
+**644、563 和 950 题各有 120 次递归，全部被判错，原因各不相同。** 三题合计占有效错选的 30.23%（360/1,191）。563 题集中在读图和任务定位，644 题涉及规律推断与多解，950 题的图文和原标签存在疑点。图中沿用原判分，将存疑项单列。
+
+![MathVista 第 2–11 轮逐题错选与强制收尾](figures/per_question_errors.svg)
+
+[查看 20 题明细表、逐链案例和双类错误证据](MathVista_RQ1_zh.md#per-question)　·　[逐题统计 CSV](tables/per_question_r.csv)
 
 ## 如何查阅
 

@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="891" viewBox="0 0 1200 891" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">MathVista 逐题结果｜递归错选与强制收尾</title>
+<desc id="desc">按第 2 至 11 轮的有效错选数降序排列。20 题共 1191 次错选和 272 次强制收尾，其中 186 次重合。各题错选与强制收尾次数依次为 644 三角内外数 120 与 50，563 屏幕数字比较 120 与 0，950 指数曲线斜率 120 与 0，408 斜边射影 110 与 12，203 网格角正切 100 与 1，151 曲面极大值 100 与 0，872 蓝格平移 90 与 2，257 正方形面积差 85 与 74，778 多边形递变 80 与 0，48 矩形内错角 74 与 5，116 叶脉计数 52 与 0，836 鱼类大小比较 50 与 0，206 位似倍率 40 与 44，198 三角数阵 30 与 63，236 等角对等边 10 与 20，786 等腰梯形底角 10 与 1，117 折线值域 0 与 0，242 四边形内角和 0 与 0，308 函数类型 0 与 0，540 扇区分数 0 与 0。报告第 6.1 节列出全部计数。</desc>
+<rect x="0" y="0" width="1200" height="891" fill="#f6f8fb" rx="0"/>
+<g font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, WenQuanYi Micro Hei, sans-serif">
+<text x="30" y="50" font-size="32" font-weight="700" fill="#122e48" text-anchor="start">错误集中在哪些题？</text>
+<text x="1166" y="47" font-size="19" font-weight="700" fill="#375775" text-anchor="end">MathVista   /   20 题</text>
+<text x="31" y="87" font-size="19" font-weight="400" fill="#122e48" text-anchor="start">每题 12 条链 × 10 轮，共 120 次递归。左图按主因拆分有效错选，右图统计所有强制收尾，包括选对和选错。</text>
+<rect x="250" y="113" width="16" height="16" fill="#11697b" rx="2"/>
+<text x="273" y="128" font-size="17" font-weight="500" fill="#122e48" text-anchor="start">视觉与图形</text>
+<rect x="389" y="113" width="16" height="16" fill="#bf530d" rx="2"/>
+<text x="412" y="128" font-size="17" font-weight="500" fill="#122e48" text-anchor="start">数学推理</text>
+<rect x="513" y="113" width="16" height="16" fill="#727c90" rx="2"/>
+<text x="536" y="128" font-size="17" font-weight="500" fill="#122e48" text-anchor="start">待定</text>
+<rect x="596" y="113" width="16" height="16" fill="#3765aa" rx="2"/>
+<text x="619" y="128" font-size="17" font-weight="500" fill="#122e48" text-anchor="start">题面或规则存疑</text>
+<rect x="765" y="113" width="16" height="16" fill="#97652a" rx="2"/>
+<text x="788" y="128" font-size="17" font-weight="500" fill="#122e48" text-anchor="start">任务定位</text>
+<rect x="884" y="113" width="16" height="16" fill="#7953a1" rx="2"/>
+<text x="907" y="128" font-size="17" font-weight="500" fill="#122e48" text-anchor="start">强制收尾</text>
+<text x="31" y="170" font-size="15" font-weight="700" fill="#375775" text-anchor="start">题号</text>
+<text x="99" y="170" font-size="15" font-weight="700" fill="#375775" text-anchor="start">题目</text>
+<text x="250" y="170" font-size="15" font-weight="400" fill="#375775" text-anchor="middle">0</text>
+<rect x="250" y="181" width="1" height="608" fill="#aec1d2" rx="0"/>
+<text x="385" y="170" font-size="15" font-weight="400" fill="#375775" text-anchor="middle">30</text>
+<rect x="385" y="181" width="1" height="608" fill="#d2dee9" rx="0"/>
+<text x="520" y="170" font-size="15" font-weight="400" fill="#375775" text-anchor="middle">60</text>
+<rect x="520" y="181" width="1" height="608" fill="#d2dee9" rx="0"/>
+<text x="655" y="170" font-size="15" font-weight="400" fill="#375775" text-anchor="middle">90</text>
+<rect x="655" y="181" width="1" height="608" fill="#d2dee9" rx="0"/>
+<text x="790" y="170" font-size="15" font-weight="400" fill="#375775" text-anchor="middle">120</text>
+<rect x="790" y="181" width="1" height="608" fill="#d2dee9" rx="0"/>
+<text x="884" y="170" font-size="15" font-weight="400" fill="#375775" text-anchor="middle">0</text>
+<rect x="884" y="181" width="1" height="608" fill="#aec1d2" rx="0"/>
+<text x="974" y="170" font-size="15" font-weight="400" fill="#375775" text-anchor="middle">30</text>
+<rect x="974" y="181" width="1" height="608" fill="#d2dee9" rx="0"/>
+<text x="1064" y="170" font-size="15" font-weight="400" fill="#375775" text-anchor="middle">60</text>
+<rect x="1064" y="181" width="1" height="608" fill="#d2dee9" rx="0"/>
+<text x="1154" y="170" font-size="15" font-weight="400" fill="#375775" text-anchor="middle">90</text>
+<rect x="1154" y="181" width="1" height="608" fill="#d2dee9" rx="0"/>
+<g id="q644">
+<text x="31" y="206" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">644</text>
+<text x="99" y="206" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">三角内外数</text>
+<rect x="250" y="189" width="292.5" height="22" fill="#bf530d" rx="1.5"/>
+<text x="396.25" y="205.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">65</text>
+<rect x="542.5" y="189" width="67.5" height="22" fill="#727c90" rx="1.5"/>
+<text x="576.25" y="205.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">15</text>
+<rect x="610" y="189" width="180" height="22" fill="#3765aa" rx="1.5"/>
+<text x="700" y="205.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">40</text>
+<text x="800" y="206" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">120</text>
+<rect x="884" y="189" width="150" height="22" fill="#7953a1" rx="2"/>
+<text x="1044" y="206" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">50</text>
+</g>
+<g id="q563">
+<text x="31" y="244" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">563</text>
+<text x="99" y="244" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">屏幕数字比较</text>
+<rect x="250" y="227" width="450" height="22" fill="#11697b" rx="1.5"/>
+<text x="475" y="243.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">100</text>
+<rect x="700" y="227" width="90" height="22" fill="#97652a" rx="1.5"/>
+<text x="745" y="243.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">20</text>
+<text x="800" y="244" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">120</text>
+<text x="894" y="244" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">0</text>
+</g>
+<g id="q950">
+<text x="31" y="282" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">950</text>
+<text x="99" y="282" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">指数曲线斜率</text>
+<rect x="250" y="265" width="540" height="22" fill="#3765aa" rx="1.5"/>
+<text x="520" y="281.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">120</text>
+<text x="800" y="282" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">120</text>
+<text x="894" y="282" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">0</text>
+</g>
+<g id="q408">
+<text x="31" y="320" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">408</text>
+<text x="99" y="320" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">斜边射影</text>
+<rect x="250" y="303" width="495" height="22" fill="#11697b" rx="1.5"/>
+<text x="497.5" y="319.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">110</text>
+<text x="755" y="320" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">110</text>
+<rect x="884" y="303" width="36" height="22" fill="#7953a1" rx="2"/>
+<text x="930" y="320" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">12</text>
+</g>
+<g id="q203">
+<text x="31" y="358" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">203</text>
+<text x="99" y="358" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">网格角正切</text>
+<rect x="250" y="341" width="450" height="22" fill="#11697b" rx="1.5"/>
+<text x="475" y="357.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">100</text>
+<text x="710" y="358" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">100</text>
+<rect x="884" y="341" width="3" height="22" fill="#7953a1" rx="2"/>
+<text x="897" y="358" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">1</text>
+</g>
+<g id="q151">
+<text x="31" y="396" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">151</text>
+<text x="99" y="396" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">曲面极大值</text>
+<rect x="250" y="379" width="450" height="22" fill="#11697b" rx="1.5"/>
+<text x="475" y="395.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">100</text>
+<text x="710" y="396" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">100</text>
+<text x="894" y="396" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">0</text>
+</g>
+<g id="q872">
+<text x="31" y="434" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">872</text>
+<text x="99" y="434" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">蓝格平移</text>
+<rect x="250" y="417" width="405" height="22" fill="#11697b" rx="1.5"/>
+<text x="452.5" y="433.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">90</text>
+<text x="665" y="434" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">90</text>
+<rect x="884" y="417" width="6" height="22" fill="#7953a1" rx="2"/>
+<text x="900" y="434" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">2</text>
+</g>
+<g id="q257">
+<text x="31" y="472" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">257</text>
+<text x="99" y="472" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">正方形面积差</text>
+<rect x="250" y="455" width="378" height="22" fill="#11697b" rx="1.5"/>
+<text x="439" y="471.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">84</text>
+<rect x="628" y="455" width="4.5" height="22" fill="#bf530d" rx="1.5"/>
+<text x="642.5" y="472" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">85</text>
+<rect x="884" y="455" width="222" height="22" fill="#7953a1" rx="2"/>
+<text x="1116" y="472" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">74</text>
+</g>
+<g id="q778">
+<text x="31" y="510" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">778</text>
+<text x="99" y="510" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">多边形递变</text>
+<rect x="250" y="493" width="360" height="22" fill="#11697b" rx="1.5"/>
+<text x="430" y="509.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">80</text>
+<text x="620" y="510" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">80</text>
+<text x="894" y="510" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">0</text>
+</g>
+<g id="q48">
+<text x="31" y="548" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">48</text>
+<text x="99" y="548" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">矩形内错角</text>
+<rect x="250" y="531" width="333" height="22" fill="#11697b" rx="1.5"/>
+<text x="416.5" y="547.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">74</text>
+<text x="593" y="548" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">74</text>
+<rect x="884" y="531" width="15" height="22" fill="#7953a1" rx="2"/>
+<text x="909" y="548" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">5</text>
+</g>
+<g id="q116">
+<text x="31" y="586" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">116</text>
+<text x="99" y="586" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">叶脉计数</text>
+<rect x="250" y="569" width="229.5" height="22" fill="#11697b" rx="1.5"/>
+<text x="364.75" y="585.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">51</text>
+<rect x="479.5" y="569" width="4.5" height="22" fill="#bf530d" rx="1.5"/>
+<text x="494" y="586" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">52</text>
+<text x="894" y="586" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">0</text>
+</g>
+<g id="q836">
+<text x="31" y="624" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">836</text>
+<text x="99" y="624" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">鱼类大小比较</text>
+<rect x="250" y="607" width="225" height="22" fill="#11697b" rx="1.5"/>
+<text x="362.5" y="623.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">50</text>
+<text x="485" y="624" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">50</text>
+<text x="894" y="624" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">0</text>
+</g>
+<g id="q206">
+<text x="31" y="662" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">206</text>
+<text x="99" y="662" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">位似倍率</text>
+<rect x="250" y="645" width="153" height="22" fill="#11697b" rx="1.5"/>
+<text x="326.5" y="661.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">34</text>
+<rect x="403" y="645" width="27" height="22" fill="#bf530d" rx="1.5"/>
+<text x="440" y="662" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">40</text>
+<rect x="884" y="645" width="132" height="22" fill="#7953a1" rx="2"/>
+<text x="1026" y="662" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">44</text>
+</g>
+<g id="q198">
+<text x="31" y="700" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">198</text>
+<text x="99" y="700" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">三角数阵</text>
+<rect x="250" y="683" width="4.5" height="22" fill="#11697b" rx="1.5"/>
+<rect x="254.5" y="683" width="76.5" height="22" fill="#bf530d" rx="1.5"/>
+<text x="292.75" y="699.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">17</text>
+<rect x="331" y="683" width="54" height="22" fill="#727c90" rx="1.5"/>
+<text x="358" y="699.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">12</text>
+<text x="395" y="700" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">30</text>
+<rect x="884" y="683" width="189" height="22" fill="#7953a1" rx="2"/>
+<text x="1083" y="700" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">63</text>
+</g>
+<g id="q236">
+<text x="31" y="738" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">236</text>
+<text x="99" y="738" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">等角对等边</text>
+<rect x="250" y="721" width="45" height="22" fill="#bf530d" rx="1.5"/>
+<text x="272.5" y="737.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<text x="305" y="738" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">10</text>
+<rect x="884" y="721" width="60" height="22" fill="#7953a1" rx="2"/>
+<text x="954" y="738" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">20</text>
+</g>
+<g id="q786">
+<text x="31" y="776" font-size="19" font-weight="700" fill="#122e48" text-anchor="start">786</text>
+<text x="99" y="776" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">等腰梯形底角</text>
+<rect x="250" y="759" width="45" height="22" fill="#11697b" rx="1.5"/>
+<text x="272.5" y="775.5" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<text x="305" y="776" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">10</text>
+<rect x="884" y="759" width="3" height="22" fill="#7953a1" rx="2"/>
+<text x="897" y="776" font-size="18" font-weight="700" fill="#122e48" text-anchor="start">1</text>
+</g>
+<rect x="31" y="801" width="1136" height="1" fill="#d4dfea" rx="0"/>
+<text x="31" y="835" font-size="17" font-weight="400" fill="#122e48" text-anchor="start">另有 7 条未解析回答，未计入左图。117、242、308、540 题的错选和强制收尾均为 0，完整计数见报告第 6.1 节。</text>
+<text x="31" y="867" font-size="17" font-weight="400" fill="#375775" text-anchor="start">同一回答可同时计入左右两图。272 次强制收尾中，186 次选错，86 次选对。颜色仅表示错选主因，无法排除其他偏差。</text>
+</g>
+</svg>
