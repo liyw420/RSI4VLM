@@ -1,0 +1,546 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="790" viewBox="0 0 860 790" role="img" aria-labelledby="title desc">
+<title id="title">MathVerse · 每题每轮的答对条数差</title><desc id="desc">双状态减原生，每题每组 12 条链。末轮双状态在 9 题上落后，7 题持平，4 题领先。增益差等于 T11 差值减去 T1 差值。</desc>
+<rect width="860" height="790" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#152e3d" text-anchor="middle">
+<text x="22" y="33" text-anchor="start" font-weight="700" font-size="21">每题每轮的答对条数差</text>
+<text x="22" y="59" fill="#475e6b" text-anchor="start">双状态减原生，每题每组 12 条链。按末轮差值从低到高排列。</text>
+<rect x="535" y="20" width="12" height="12" fill="#9c3624" rx="2"/>
+<text x="555" y="32" fill="#9c3624" text-anchor="start" font-weight="700">9 题落后</text>
+<rect x="638" y="20" width="12" height="12" fill="#475e6b" rx="2"/>
+<text x="658" y="32" fill="#475e6b" text-anchor="start" font-weight="700">7 题持平</text>
+<rect x="741" y="20" width="12" height="12" fill="#006c61" rx="2"/>
+<text x="761" y="32" fill="#006c61" text-anchor="start" font-weight="700">4 题领先</text>
+<text x="835" y="59" fill="#475e6b" text-anchor="end">双状态在第 11 轮的表现</text>
+<text x="51" y="96" fill="#475e6b" text-anchor="end" font-weight="700">题号</text>
+<text x="65" y="96" fill="#475e6b" text-anchor="start" font-weight="700">题目</text>
+<text x="188" y="96" fill="#475e6b" font-weight="700">T1</text>
+<text x="242" y="96" fill="#475e6b" font-weight="700">T2</text>
+<text x="296" y="96" fill="#475e6b" font-weight="700">T3</text>
+<text x="350" y="96" fill="#475e6b" font-weight="700">T4</text>
+<text x="404" y="96" fill="#475e6b" font-weight="700">T5</text>
+<text x="458" y="96" fill="#475e6b" font-weight="700">T6</text>
+<text x="512" y="96" fill="#475e6b" font-weight="700">T7</text>
+<text x="566" y="96" fill="#475e6b" font-weight="700">T8</text>
+<text x="620" y="96" fill="#475e6b" font-weight="700">T9</text>
+<text x="674" y="96" fill="#475e6b" font-weight="700">T10</text>
+<text x="728" y="96" font-weight="700">T11</text>
+<text x="801" y="96" font-weight="700">增益差</text>
+<path d="M18 107L842 107" stroke="#c6d3d9" stroke-width="1"/>
+<text x="51" y="131" fill="#475e6b" text-anchor="end">324</text>
+<text x="65" y="131" text-anchor="start">正八边形面积</text>
+<rect x="162" y="113" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="188" y="131" fill="#23150f" font-weight="700">−3</text>
+<rect x="216" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="242" y="131" fill="#ffffff" font-weight="700">−5</text>
+<rect x="270" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="296" y="131" fill="#ffffff" font-weight="700">−5</text>
+<rect x="324" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="350" y="131" fill="#ffffff" font-weight="700">−5</text>
+<rect x="378" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="404" y="131" fill="#ffffff" font-weight="700">−5</text>
+<rect x="432" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="458" y="131" fill="#ffffff" font-weight="700">−5</text>
+<rect x="486" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="512" y="131" fill="#ffffff" font-weight="700">−5</text>
+<rect x="540" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="566" y="131" fill="#ffffff" font-weight="700">−5</text>
+<rect x="594" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="620" y="131" fill="#ffffff" font-weight="700">−5</text>
+<rect x="648" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="674" y="131" fill="#ffffff" font-weight="700">−5</text>
+<rect x="702" y="113" width="52" height="26" fill="#973b2d" rx="2"/>
+<text x="728" y="131" fill="#ffffff" font-weight="700">−5</text>
+<text x="801" y="131" fill="#9c3624" font-weight="700">−2</text>
+<text x="51" y="159" fill="#475e6b" text-anchor="end">322</text>
+<text x="65" y="159" text-anchor="start">角平分线</text>
+<rect x="162" y="141" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="159" fill="#667c86">0</text>
+<rect x="216" y="141" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="242" y="159" fill="#005749" font-weight="700">+1</text>
+<rect x="270" y="141" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="296" y="159" fill="#667c86">0</text>
+<rect x="324" y="141" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="350" y="159" fill="#6f2410" font-weight="700">−2</text>
+<rect x="378" y="141" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="404" y="159" fill="#6f2410" font-weight="700">−2</text>
+<rect x="432" y="141" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="458" y="159" fill="#822f1b" font-weight="700">−1</text>
+<rect x="486" y="141" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="512" y="159" fill="#822f1b" font-weight="700">−1</text>
+<rect x="540" y="141" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="566" y="159" fill="#822f1b" font-weight="700">−1</text>
+<rect x="594" y="141" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="620" y="159" fill="#822f1b" font-weight="700">−1</text>
+<rect x="648" y="141" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="674" y="159" fill="#6f2410" font-weight="700">−2</text>
+<rect x="702" y="141" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="728" y="159" fill="#23150f" font-weight="700">−3</text>
+<text x="801" y="159" fill="#9c3624" font-weight="700">−3</text>
+<text x="51" y="187" fill="#475e6b" text-anchor="end">576</text>
+<text x="65" y="187" text-anchor="start">多项式零点</text>
+<rect x="162" y="169" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="188" y="187" fill="#6f2410" font-weight="700">−2</text>
+<rect x="216" y="169" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="242" y="187" fill="#6f2410" font-weight="700">−2</text>
+<rect x="270" y="169" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="296" y="187" fill="#6f2410" font-weight="700">−2</text>
+<rect x="324" y="169" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="350" y="187" fill="#822f1b" font-weight="700">−1</text>
+<rect x="378" y="169" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="404" y="187" fill="#6f2410" font-weight="700">−2</text>
+<rect x="432" y="169" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="458" y="187" fill="#23150f" font-weight="700">−3</text>
+<rect x="486" y="169" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="512" y="187" fill="#23150f" font-weight="700">−3</text>
+<rect x="540" y="169" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="566" y="187" fill="#23150f" font-weight="700">−3</text>
+<rect x="594" y="169" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="620" y="187" fill="#23150f" font-weight="700">−3</text>
+<rect x="648" y="169" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="674" y="187" fill="#23150f" font-weight="700">−3</text>
+<rect x="702" y="169" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="728" y="187" fill="#6f2410" font-weight="700">−2</text>
+<text x="801" y="187" fill="#475e6b">0</text>
+<text x="51" y="215" fill="#475e6b" text-anchor="end">507</text>
+<text x="65" y="215" text-anchor="start">直线方程</text>
+<rect x="162" y="197" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="188" y="215" fill="#23150f" font-weight="700">−3</text>
+<rect x="216" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="242" y="215" fill="#6f2410" font-weight="700">−2</text>
+<rect x="270" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="296" y="215" fill="#6f2410" font-weight="700">−2</text>
+<rect x="324" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="350" y="215" fill="#6f2410" font-weight="700">−2</text>
+<rect x="378" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="404" y="215" fill="#6f2410" font-weight="700">−2</text>
+<rect x="432" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="458" y="215" fill="#6f2410" font-weight="700">−2</text>
+<rect x="486" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="512" y="215" fill="#6f2410" font-weight="700">−2</text>
+<rect x="540" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="566" y="215" fill="#6f2410" font-weight="700">−2</text>
+<rect x="594" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="620" y="215" fill="#6f2410" font-weight="700">−2</text>
+<rect x="648" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="674" y="215" fill="#6f2410" font-weight="700">−2</text>
+<rect x="702" y="197" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="728" y="215" fill="#6f2410" font-weight="700">−2</text>
+<text x="801" y="215" fill="#006c61" font-weight="700">+1</text>
+<text x="51" y="243" fill="#475e6b" text-anchor="end">753</text>
+<text x="65" y="243" text-anchor="start">容器注水</text>
+<rect x="162" y="225" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="243" fill="#667c86">0</text>
+<rect x="216" y="225" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="242" y="243" fill="#667c86">0</text>
+<rect x="270" y="225" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="296" y="243" fill="#822f1b" font-weight="700">−1</text>
+<rect x="324" y="225" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="350" y="243" fill="#23150f" font-weight="700">−3</text>
+<rect x="378" y="225" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="404" y="243" fill="#23150f" font-weight="700">−3</text>
+<rect x="432" y="225" width="52" height="26" fill="#cd7259" rx="2"/>
+<text x="458" y="243" fill="#23150f" font-weight="700">−3</text>
+<rect x="486" y="225" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="512" y="243" fill="#6f2410" font-weight="700">−2</text>
+<rect x="540" y="225" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="566" y="243" fill="#6f2410" font-weight="700">−2</text>
+<rect x="594" y="225" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="620" y="243" fill="#6f2410" font-weight="700">−2</text>
+<rect x="648" y="225" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="674" y="243" fill="#822f1b" font-weight="700">−1</text>
+<rect x="702" y="225" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="728" y="243" fill="#822f1b" font-weight="700">−1</text>
+<text x="801" y="243" fill="#9c3624" font-weight="700">−1</text>
+<text x="51" y="271" fill="#475e6b" text-anchor="end">267</text>
+<text x="65" y="271" text-anchor="start">圆周角</text>
+<rect x="162" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="188" y="271" fill="#822f1b" font-weight="700">−1</text>
+<rect x="216" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="242" y="271" fill="#822f1b" font-weight="700">−1</text>
+<rect x="270" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="296" y="271" fill="#822f1b" font-weight="700">−1</text>
+<rect x="324" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="350" y="271" fill="#822f1b" font-weight="700">−1</text>
+<rect x="378" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="404" y="271" fill="#822f1b" font-weight="700">−1</text>
+<rect x="432" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="458" y="271" fill="#822f1b" font-weight="700">−1</text>
+<rect x="486" y="253" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="512" y="271" fill="#667c86">0</text>
+<rect x="540" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="566" y="271" fill="#822f1b" font-weight="700">−1</text>
+<rect x="594" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="620" y="271" fill="#822f1b" font-weight="700">−1</text>
+<rect x="648" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="674" y="271" fill="#822f1b" font-weight="700">−1</text>
+<rect x="702" y="253" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="728" y="271" fill="#822f1b" font-weight="700">−1</text>
+<text x="801" y="271" fill="#475e6b">0</text>
+<text x="51" y="299" fill="#475e6b" text-anchor="end">597</text>
+<text x="65" y="299" text-anchor="start">曲线交点</text>
+<rect x="162" y="281" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="299" fill="#667c86">0</text>
+<rect x="216" y="281" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="242" y="299" fill="#667c86">0</text>
+<rect x="270" y="281" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="296" y="299" fill="#822f1b" font-weight="700">−1</text>
+<rect x="324" y="281" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="350" y="299" fill="#822f1b" font-weight="700">−1</text>
+<rect x="378" y="281" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="404" y="299" fill="#822f1b" font-weight="700">−1</text>
+<rect x="432" y="281" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="458" y="299" fill="#822f1b" font-weight="700">−1</text>
+<rect x="486" y="281" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="512" y="299" fill="#822f1b" font-weight="700">−1</text>
+<rect x="540" y="281" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="566" y="299" fill="#822f1b" font-weight="700">−1</text>
+<rect x="594" y="281" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="620" y="299" fill="#822f1b" font-weight="700">−1</text>
+<rect x="648" y="281" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="674" y="299" fill="#822f1b" font-weight="700">−1</text>
+<rect x="702" y="281" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="728" y="299" fill="#822f1b" font-weight="700">−1</text>
+<text x="801" y="299" fill="#9c3624" font-weight="700">−1</text>
+<text x="51" y="327" fill="#475e6b" text-anchor="end">315</text>
+<text x="65" y="327" text-anchor="start">等腰三角形</text>
+<rect x="162" y="309" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="327" fill="#667c86">0</text>
+<rect x="216" y="309" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="242" y="327" fill="#005749" font-weight="700">+1</text>
+<rect x="270" y="309" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="296" y="327" fill="#667c86">0</text>
+<rect x="324" y="309" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="350" y="327" fill="#667c86">0</text>
+<rect x="378" y="309" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="404" y="327" fill="#822f1b" font-weight="700">−1</text>
+<rect x="432" y="309" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="458" y="327" fill="#822f1b" font-weight="700">−1</text>
+<rect x="486" y="309" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="512" y="327" fill="#822f1b" font-weight="700">−1</text>
+<rect x="540" y="309" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="566" y="327" fill="#822f1b" font-weight="700">−1</text>
+<rect x="594" y="309" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="620" y="327" fill="#822f1b" font-weight="700">−1</text>
+<rect x="648" y="309" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="674" y="327" fill="#822f1b" font-weight="700">−1</text>
+<rect x="702" y="309" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="728" y="327" fill="#822f1b" font-weight="700">−1</text>
+<text x="801" y="327" fill="#9c3624" font-weight="700">−1</text>
+<text x="51" y="355" fill="#475e6b" text-anchor="end">290</text>
+<text x="65" y="355" text-anchor="start">三角形外角</text>
+<rect x="162" y="337" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="188" y="355" fill="#822f1b" font-weight="700">−1</text>
+<rect x="216" y="337" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="242" y="355" fill="#667c86">0</text>
+<rect x="270" y="337" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="296" y="355" fill="#667c86">0</text>
+<rect x="324" y="337" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="350" y="355" fill="#005749" font-weight="700">+1</text>
+<rect x="378" y="337" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="404" y="355" fill="#005749" font-weight="700">+1</text>
+<rect x="432" y="337" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="458" y="355" fill="#005749" font-weight="700">+1</text>
+<rect x="486" y="337" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="512" y="355" fill="#667c86">0</text>
+<rect x="540" y="337" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="566" y="355" fill="#667c86">0</text>
+<rect x="594" y="337" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="620" y="355" fill="#822f1b" font-weight="700">−1</text>
+<rect x="648" y="337" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="674" y="355" fill="#822f1b" font-weight="700">−1</text>
+<rect x="702" y="337" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="728" y="355" fill="#822f1b" font-weight="700">−1</text>
+<text x="801" y="355" fill="#475e6b">0</text>
+<text x="51" y="388" fill="#475e6b" text-anchor="end">18</text>
+<text x="65" y="388" text-anchor="start">平行线截角</text>
+<rect x="162" y="370" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="388" fill="#667c86">0</text>
+<rect x="216" y="370" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="242" y="388" fill="#6f2410" font-weight="700">−2</text>
+<rect x="270" y="370" width="52" height="26" fill="#efb7a4" rx="2"/>
+<text x="296" y="388" fill="#6f2410" font-weight="700">−2</text>
+<rect x="324" y="370" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="350" y="388" fill="#822f1b" font-weight="700">−1</text>
+<rect x="378" y="370" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="404" y="388" fill="#822f1b" font-weight="700">−1</text>
+<rect x="432" y="370" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="458" y="388" fill="#822f1b" font-weight="700">−1</text>
+<rect x="486" y="370" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="512" y="388" fill="#822f1b" font-weight="700">−1</text>
+<rect x="540" y="370" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="566" y="388" fill="#822f1b" font-weight="700">−1</text>
+<rect x="594" y="370" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="620" y="388" fill="#822f1b" font-weight="700">−1</text>
+<rect x="648" y="370" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="674" y="388" fill="#667c86">0</text>
+<rect x="702" y="370" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="728" y="388" fill="#667c86">0</text>
+<text x="801" y="388" fill="#475e6b">0</text>
+<text x="51" y="416" fill="#475e6b" text-anchor="end">607</text>
+<text x="65" y="416" text-anchor="start">话费斜率</text>
+<rect x="162" y="398" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="188" y="416" fill="#822f1b" font-weight="700">−1</text>
+<rect x="216" y="398" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="242" y="416" fill="#822f1b" font-weight="700">−1</text>
+<rect x="270" y="398" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="296" y="416" fill="#822f1b" font-weight="700">−1</text>
+<rect x="324" y="398" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="350" y="416" fill="#822f1b" font-weight="700">−1</text>
+<rect x="378" y="398" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="404" y="416" fill="#822f1b" font-weight="700">−1</text>
+<rect x="432" y="398" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="458" y="416" fill="#667c86">0</text>
+<rect x="486" y="398" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="512" y="416" fill="#667c86">0</text>
+<rect x="540" y="398" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="566" y="416" fill="#667c86">0</text>
+<rect x="594" y="398" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="620" y="416" fill="#667c86">0</text>
+<rect x="648" y="398" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="674" y="416" fill="#667c86">0</text>
+<rect x="702" y="398" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="728" y="416" fill="#667c86">0</text>
+<text x="801" y="416" fill="#006c61" font-weight="700">+1</text>
+<text x="51" y="444" fill="#475e6b" text-anchor="end">496</text>
+<text x="65" y="444" text-anchor="start">一一函数</text>
+<rect x="162" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="444" fill="#667c86">0</text>
+<rect x="216" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="242" y="444" fill="#667c86">0</text>
+<rect x="270" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="296" y="444" fill="#667c86">0</text>
+<rect x="324" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="350" y="444" fill="#667c86">0</text>
+<rect x="378" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="404" y="444" fill="#667c86">0</text>
+<rect x="432" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="458" y="444" fill="#667c86">0</text>
+<rect x="486" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="512" y="444" fill="#667c86">0</text>
+<rect x="540" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="566" y="444" fill="#667c86">0</text>
+<rect x="594" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="620" y="444" fill="#667c86">0</text>
+<rect x="648" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="674" y="444" fill="#667c86">0</text>
+<rect x="702" y="426" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="728" y="444" fill="#667c86">0</text>
+<text x="801" y="444" fill="#475e6b">0</text>
+<text x="51" y="472" fill="#475e6b" text-anchor="end">528</text>
+<text x="65" y="472" text-anchor="start">单位圆</text>
+<rect x="162" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="472" fill="#667c86">0</text>
+<rect x="216" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="242" y="472" fill="#667c86">0</text>
+<rect x="270" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="296" y="472" fill="#667c86">0</text>
+<rect x="324" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="350" y="472" fill="#667c86">0</text>
+<rect x="378" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="404" y="472" fill="#667c86">0</text>
+<rect x="432" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="458" y="472" fill="#667c86">0</text>
+<rect x="486" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="512" y="472" fill="#667c86">0</text>
+<rect x="540" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="566" y="472" fill="#667c86">0</text>
+<rect x="594" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="620" y="472" fill="#667c86">0</text>
+<rect x="648" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="674" y="472" fill="#667c86">0</text>
+<rect x="702" y="454" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="728" y="472" fill="#667c86">0</text>
+<text x="801" y="472" fill="#475e6b">0</text>
+<text x="51" y="500" fill="#475e6b" text-anchor="end">583</text>
+<text x="65" y="500" text-anchor="start">反函数</text>
+<rect x="162" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="500" fill="#667c86">0</text>
+<rect x="216" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="242" y="500" fill="#667c86">0</text>
+<rect x="270" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="296" y="500" fill="#667c86">0</text>
+<rect x="324" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="350" y="500" fill="#667c86">0</text>
+<rect x="378" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="404" y="500" fill="#667c86">0</text>
+<rect x="432" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="458" y="500" fill="#667c86">0</text>
+<rect x="486" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="512" y="500" fill="#667c86">0</text>
+<rect x="540" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="566" y="500" fill="#667c86">0</text>
+<rect x="594" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="620" y="500" fill="#667c86">0</text>
+<rect x="648" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="674" y="500" fill="#667c86">0</text>
+<rect x="702" y="482" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="728" y="500" fill="#667c86">0</text>
+<text x="801" y="500" fill="#475e6b">0</text>
+<text x="51" y="528" fill="#475e6b" text-anchor="end">603</text>
+<text x="65" y="528" text-anchor="start">骑行速度</text>
+<rect x="162" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="528" fill="#667c86">0</text>
+<rect x="216" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="242" y="528" fill="#667c86">0</text>
+<rect x="270" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="296" y="528" fill="#667c86">0</text>
+<rect x="324" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="350" y="528" fill="#667c86">0</text>
+<rect x="378" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="404" y="528" fill="#667c86">0</text>
+<rect x="432" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="458" y="528" fill="#667c86">0</text>
+<rect x="486" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="512" y="528" fill="#667c86">0</text>
+<rect x="540" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="566" y="528" fill="#667c86">0</text>
+<rect x="594" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="620" y="528" fill="#667c86">0</text>
+<rect x="648" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="674" y="528" fill="#667c86">0</text>
+<rect x="702" y="510" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="728" y="528" fill="#667c86">0</text>
+<text x="801" y="528" fill="#475e6b">0</text>
+<text x="51" y="556" fill="#475e6b" text-anchor="end">756</text>
+<text x="65" y="556" text-anchor="start">公共斜边</text>
+<rect x="162" y="538" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="556" fill="#667c86">0</text>
+<rect x="216" y="538" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="242" y="556" fill="#667c86">0</text>
+<rect x="270" y="538" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="296" y="556" fill="#00473d" font-weight="700">+2</text>
+<rect x="324" y="538" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="350" y="556" fill="#00473d" font-weight="700">+2</text>
+<rect x="378" y="538" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="404" y="556" fill="#00473d" font-weight="700">+2</text>
+<rect x="432" y="538" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="458" y="556" fill="#822f1b" font-weight="700">−1</text>
+<rect x="486" y="538" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="512" y="556" fill="#822f1b" font-weight="700">−1</text>
+<rect x="540" y="538" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="566" y="556" fill="#822f1b" font-weight="700">−1</text>
+<rect x="594" y="538" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="620" y="556" fill="#822f1b" font-weight="700">−1</text>
+<rect x="648" y="538" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="674" y="556" fill="#822f1b" font-weight="700">−1</text>
+<rect x="702" y="538" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="728" y="556" fill="#667c86">0</text>
+<text x="801" y="556" fill="#475e6b">0</text>
+<text x="51" y="589" fill="#475e6b" text-anchor="end">210</text>
+<text x="65" y="589" text-anchor="start">相似三角形</text>
+<rect x="162" y="571" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="188" y="589" fill="#667c86">0</text>
+<rect x="216" y="571" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="242" y="589" fill="#822f1b" font-weight="700">−1</text>
+<rect x="270" y="571" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="296" y="589" fill="#822f1b" font-weight="700">−1</text>
+<rect x="324" y="571" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="350" y="589" fill="#822f1b" font-weight="700">−1</text>
+<rect x="378" y="571" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="404" y="589" fill="#822f1b" font-weight="700">−1</text>
+<rect x="432" y="571" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="458" y="589" fill="#667c86">0</text>
+<rect x="486" y="571" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="512" y="589" fill="#667c86">0</text>
+<rect x="540" y="571" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="566" y="589" fill="#005749" font-weight="700">+1</text>
+<rect x="594" y="571" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="620" y="589" fill="#005749" font-weight="700">+1</text>
+<rect x="648" y="571" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="674" y="589" fill="#005749" font-weight="700">+1</text>
+<rect x="702" y="571" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="728" y="589" fill="#005749" font-weight="700">+1</text>
+<text x="801" y="589" fill="#006c61" font-weight="700">+1</text>
+<text x="51" y="617" fill="#475e6b" text-anchor="end">203</text>
+<text x="65" y="617" text-anchor="start">四边形外角</text>
+<rect x="162" y="599" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="188" y="617" fill="#005749" font-weight="700">+1</text>
+<rect x="216" y="599" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="242" y="617" fill="#667c86">0</text>
+<rect x="270" y="599" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="296" y="617" fill="#005749" font-weight="700">+1</text>
+<rect x="324" y="599" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="350" y="617" fill="#005749" font-weight="700">+1</text>
+<rect x="378" y="599" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="404" y="617" fill="#005749" font-weight="700">+1</text>
+<rect x="432" y="599" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="458" y="617" fill="#00473d" font-weight="700">+2</text>
+<rect x="486" y="599" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="512" y="617" fill="#667c86">0</text>
+<rect x="540" y="599" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="566" y="617" fill="#822f1b" font-weight="700">−1</text>
+<rect x="594" y="599" width="52" height="26" fill="#f8e0d7" rx="2"/>
+<text x="620" y="617" fill="#822f1b" font-weight="700">−1</text>
+<rect x="648" y="599" width="52" height="26" fill="#f2f5f6" rx="2"/>
+<text x="674" y="617" fill="#667c86">0</text>
+<rect x="702" y="599" width="52" height="26" fill="#d6ece6" rx="2"/>
+<text x="728" y="617" fill="#005749" font-weight="700">+1</text>
+<text x="801" y="617" fill="#475e6b">0</text>
+<text x="51" y="645" fill="#475e6b" text-anchor="end">618</text>
+<text x="65" y="645" text-anchor="start">指数增长</text>
+<rect x="162" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="188" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="216" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="242" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="270" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="296" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="324" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="350" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="378" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="404" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="432" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="458" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="486" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="512" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="540" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="566" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="594" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="620" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="648" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="674" y="645" fill="#00473d" font-weight="700">+2</text>
+<rect x="702" y="627" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="728" y="645" fill="#00473d" font-weight="700">+2</text>
+<text x="801" y="645" fill="#475e6b">0</text>
+<text x="51" y="673" fill="#475e6b" text-anchor="end">787</text>
+<text x="65" y="673" text-anchor="start">阴影周长</text>
+<rect x="162" y="655" width="52" height="26" fill="#237c6a" rx="2"/>
+<text x="188" y="673" fill="#ffffff" font-weight="700">+3</text>
+<rect x="216" y="655" width="52" height="26" fill="#237c6a" rx="2"/>
+<text x="242" y="673" fill="#ffffff" font-weight="700">+3</text>
+<rect x="270" y="655" width="52" height="26" fill="#237c6a" rx="2"/>
+<text x="296" y="673" fill="#ffffff" font-weight="700">+3</text>
+<rect x="324" y="655" width="52" height="26" fill="#237c6a" rx="2"/>
+<text x="350" y="673" fill="#ffffff" font-weight="700">+3</text>
+<rect x="378" y="655" width="52" height="26" fill="#237c6a" rx="2"/>
+<text x="404" y="673" fill="#ffffff" font-weight="700">+3</text>
+<rect x="432" y="655" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="458" y="673" fill="#00473d" font-weight="700">+2</text>
+<rect x="486" y="655" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="512" y="673" fill="#00473d" font-weight="700">+2</text>
+<rect x="540" y="655" width="52" height="26" fill="#98d0c1" rx="2"/>
+<text x="566" y="673" fill="#00473d" font-weight="700">+2</text>
+<rect x="594" y="655" width="52" height="26" fill="#237c6a" rx="2"/>
+<text x="620" y="673" fill="#ffffff" font-weight="700">+3</text>
+<rect x="648" y="655" width="52" height="26" fill="#237c6a" rx="2"/>
+<text x="674" y="673" fill="#ffffff" font-weight="700">+3</text>
+<rect x="702" y="655" width="52" height="26" fill="#237c6a" rx="2"/>
+<text x="728" y="673" fill="#ffffff" font-weight="700">+3</text>
+<text x="801" y="673" fill="#475e6b">0</text>
+<path d="M765 112L765 681" stroke="#cad6db" stroke-width="1"/>
+<rect x="17" y="690" width="825" height="37" fill="#eaf0f3" rx="4"/>
+<text x="25" y="714" text-anchor="start" font-weight="700" font-size="15">20 题合计</text>
+<text x="188" y="714" fill="#9c3624" font-weight="700" font-size="15">−5</text>
+<text x="242" y="714" fill="#9c3624" font-weight="700" font-size="15">−7</text>
+<text x="296" y="714" fill="#9c3624" font-weight="700" font-size="15">−8</text>
+<text x="350" y="714" fill="#9c3624" font-weight="700" font-size="15">−9</text>
+<text x="404" y="714" fill="#9c3624" font-weight="700" font-size="15">−11</text>
+<text x="458" y="714" fill="#9c3624" font-weight="700" font-size="15">−12</text>
+<text x="512" y="714" fill="#9c3624" font-weight="700" font-size="15">−13</text>
+<text x="566" y="714" fill="#9c3624" font-weight="700" font-size="15">−14</text>
+<text x="620" y="714" fill="#9c3624" font-weight="700" font-size="15">−14</text>
+<text x="674" y="714" fill="#9c3624" font-weight="700" font-size="15">−12</text>
+<text x="728" y="714" fill="#9c3624" font-weight="700" font-size="15">−10</text>
+<text x="801" y="714" fill="#9c3624" font-weight="700" font-size="15">−5</text>
+<text x="22" y="751" fill="#475e6b" text-anchor="start" font-size="13">增益差 = 第 11 轮差值 − 第 1 轮差值。正值表示双状态从首轮到末轮的答对数增幅更大。</text>
+<text x="22" y="774" fill="#475e6b" text-anchor="start" font-size="13">例如第 787 题，双状态首轮与末轮均领先 3 条，增益差为 0。</text>
+</g></svg>

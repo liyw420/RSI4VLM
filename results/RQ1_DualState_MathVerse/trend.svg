@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="403" viewBox="0 0 860 403" role="img" aria-labelledby="title desc">
+<title id="title">MathVerse · 11 轮准确率对照</title><desc id="desc">原生 RSI 从 71.25% 升至 73.75%，双状态从 69.17% 升至 69.58%。两组每轮各 240 条回答。</desc>
+<rect width="860" height="403" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#152e3d" text-anchor="middle">
+<text x="23" y="34" text-anchor="start" font-weight="700" font-size="21">MathVerse 逐轮准确率</text>
+<text x="23" y="59" fill="#475e6b" text-anchor="start">每组每轮 240 条回答，无效答案计错。</text>
+<path d="M530 31L562 31" stroke="#006c61" stroke-width="2.8"/>
+<circle cx="546" cy="31.00" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="572" y="36" fill="#006c61" text-anchor="start" font-weight="700" font-size="15">原生 RSI</text>
+<path d="M663 31L695 31" stroke="#334f96" stroke-width="2.8"/>
+<path d="M679 25.4l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="705" y="36" fill="#334f96" text-anchor="start" font-weight="700" font-size="15">Dual-State RSI</text>
+<path d="M63 87L837 87" stroke="#e5ebee" stroke-width="1"/>
+<text x="52" y="92" fill="#475e6b" text-anchor="end">75%</text>
+<path d="M63 139L837 139" stroke="#e5ebee" stroke-width="1"/>
+<text x="52" y="144" fill="#475e6b" text-anchor="end">73%</text>
+<path d="M63 191L837 191" stroke="#e5ebee" stroke-width="1"/>
+<text x="52" y="196" fill="#475e6b" text-anchor="end">71%</text>
+<path d="M63 243L837 243" stroke="#e5ebee" stroke-width="1"/>
+<text x="52" y="248" fill="#475e6b" text-anchor="end">69%</text>
+<path d="M63 295L837 295" stroke="#e5ebee" stroke-width="1"/>
+<text x="52" y="300" fill="#475e6b" text-anchor="end">67%</text>
+<polyline points="94,184.50 166,152.00 238,141.17 310,130.33 382,119.50 454,119.50 526,119.50 598,119.50 670,119.50 742,119.50 814,119.50" fill="none" stroke="#006c61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="94" cy="184.50" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="94" y="172" fill="#006c61" font-weight="700">71.25</text>
+<circle cx="166" cy="152.00" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="166" y="140" fill="#006c61" font-weight="700">72.50</text>
+<circle cx="238" cy="141.17" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="238" y="129" fill="#006c61" font-weight="700">72.92</text>
+<circle cx="310" cy="130.33" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="310" y="118" fill="#006c61" font-weight="700">73.33</text>
+<circle cx="382" cy="119.50" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="382" y="108" fill="#006c61" font-weight="700">73.75</text>
+<circle cx="454" cy="119.50" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="454" y="108" fill="#006c61" font-weight="700">73.75</text>
+<circle cx="526" cy="119.50" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="526" y="108" fill="#006c61" font-weight="700">73.75</text>
+<circle cx="598" cy="119.50" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="598" y="108" fill="#006c61" font-weight="700">73.75</text>
+<circle cx="670" cy="119.50" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="670" y="108" fill="#006c61" font-weight="700">73.75</text>
+<circle cx="742" cy="119.50" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="742" y="108" fill="#006c61" font-weight="700">73.75</text>
+<circle cx="814" cy="119.50" r="4.8" fill="#006c61" stroke="#fff" stroke-width="1.2"/>
+<text x="814" y="108" fill="#006c61" font-weight="700">73.75</text>
+<polyline points="94,238.67 166,227.83 238,227.83 310,227.83 382,238.67 454,249.50 526,260.33 598,271.17 670,271.17 742,249.50 814,227.83" fill="none" stroke="#334f96" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M94 233.1l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="94" y="261" fill="#334f96" font-weight="700">69.17</text>
+<path d="M166 222.2l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="166" y="250" fill="#334f96" font-weight="700">69.58</text>
+<path d="M238 222.2l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="238" y="250" fill="#334f96" font-weight="700">69.58</text>
+<path d="M310 222.2l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="310" y="250" fill="#334f96" font-weight="700">69.58</text>
+<path d="M382 233.1l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="382" y="261" fill="#334f96" font-weight="700">69.17</text>
+<path d="M454 243.9l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="454" y="272" fill="#334f96" font-weight="700">68.75</text>
+<path d="M526 254.7l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="526" y="282" fill="#334f96" font-weight="700">68.33</text>
+<path d="M598 265.6l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="598" y="293" fill="#334f96" font-weight="700">67.92</text>
+<path d="M670 265.6l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="670" y="293" fill="#334f96" font-weight="700">67.92</text>
+<path d="M742 243.9l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="742" y="272" fill="#334f96" font-weight="700">68.75</text>
+<path d="M814 222.2l5.6 5.6-5.6 5.6-5.6-5.6Z" fill="#334f96" stroke="#fff" stroke-width="1.2"/>
+<text x="814" y="250" fill="#334f96" font-weight="700">69.58</text>
+<text x="94" y="318" fill="#475e6b" font-weight="700">T1</text>
+<text x="166" y="318" fill="#475e6b" font-weight="700">T2</text>
+<text x="238" y="318" fill="#475e6b" font-weight="700">T3</text>
+<text x="310" y="318" fill="#475e6b" font-weight="700">T4</text>
+<text x="382" y="318" fill="#475e6b" font-weight="700">T5</text>
+<text x="454" y="318" fill="#475e6b" font-weight="700">T6</text>
+<text x="526" y="318" fill="#475e6b" font-weight="700">T7</text>
+<text x="598" y="318" fill="#475e6b" font-weight="700">T8</text>
+<text x="670" y="318" fill="#475e6b" font-weight="700">T9</text>
+<text x="742" y="318" fill="#475e6b" font-weight="700">T10</text>
+<text x="814" y="318" fill="#475e6b" font-weight="700">T11</text>
+<rect x="14" y="332" width="832" height="35" fill="#f8f1ee" rx="5"/>
+<text x="22" y="355" fill="#9c3624" text-anchor="start" font-weight="700">差值</text>
+<text x="94" y="355" fill="#9c3624" font-weight="700" font-size="15">−5</text>
+<text x="166" y="355" fill="#9c3624" font-weight="700" font-size="15">−7</text>
+<text x="238" y="355" fill="#9c3624" font-weight="700" font-size="15">−8</text>
+<text x="310" y="355" fill="#9c3624" font-weight="700" font-size="15">−9</text>
+<text x="382" y="355" fill="#9c3624" font-weight="700" font-size="15">−11</text>
+<text x="454" y="355" fill="#9c3624" font-weight="700" font-size="15">−12</text>
+<text x="526" y="355" fill="#9c3624" font-weight="700" font-size="15">−13</text>
+<text x="598" y="355" fill="#9c3624" font-weight="700" font-size="15">−14</text>
+<text x="670" y="355" fill="#9c3624" font-weight="700" font-size="15">−14</text>
+<text x="742" y="355" fill="#9c3624" font-weight="700" font-size="15">−12</text>
+<text x="814" y="355" fill="#9c3624" font-weight="700" font-size="15">−10</text>
+<text x="23" y="390" fill="#475e6b" text-anchor="start" font-size="13">差值按双状态答对条数减去原生答对条数计算。第 11 轮双状态少答对 10 条，准确率低 4.17 个百分点。</text>
+</g></svg>
