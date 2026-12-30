@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "answers_verified": 5280,
+  "pairs": 2640,
+  "question_chain_pairs": 240,
+  "question_round_cells": 220,
+  "first": [
+    166,
+    202
+  ],
+  "last": [
+    167,
+    210
+  ],
+  "total": [
+    1820,
+    2281
+  ],
+  "review_positions": 120,
+  "audit_fields_per_model": 414,
+  "human_signed": false,
+  "review_repeat_disagreement": [
+    "290.02"
+  ],
+  "endpoint_pp_ci": [
+    5.833333333333333,
+    30.0
+  ],
+  "delta_of_deltas_pp_ci": [
+    -0.8333333333333334,
+    7.083333333333333
+  ],
+  "links": 647,
+  "model": {
+    "same": {
+      "preprocessor_config.json": true,
+      "chat_template.json": false,
+      "tokenizer.json": true,
+      "vision_config": true,
+      "grid_matched": 2640
+    },
+    "stats": {
+      "language": {
+        "tensors": 310,
+        "different_tensors": 305,
+        "params": 1720574976,
+        "different_bits_at_element": 1666898053
+      },
+      "vision": {
+        "tensors": 291,
+        "different_tensors": 288,
+        "params": 306242560,
+        "different_bits_at_element": 291735428
+      },
+      "merger": {
+        "tensors": 24,
+        "different_tensors": 24,
+        "params": 100714496,
+        "different_bits_at_element": 98913681
+      }
+    }
+  }
+}

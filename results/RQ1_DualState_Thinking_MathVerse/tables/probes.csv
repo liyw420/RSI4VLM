@@ -1,0 +1,13 @@
+﻿id,qid,field,phrase,pattern,I_nonempty,I_hits,I_correct,T_nonempty,T_hits,T_correct
+1,324,V,把 6 与边长连写,"\bside length (?:of |is |is given as |labeled as |is labeled as )?["" ]*6\b",131,131,46,130,0,0
+2,324,V,写出半径或外接圆半径,\b(?:circumradius|radius)\b,131,113,42,130,130,126
+3,315,V,将 48 与顶角连写,"\b(?:apex angle|vertex angle|angle at the top(?: vertex)?(?: of the triangle)?) (?:of |is |is labeled as |is given as )?["" ]*48\b",131,73,38,116,0,0
+4,290,V,出现外角一词,\b(?:exterior|external) angle\b,123,21,21,130,130,128
+5,203,V,出现四边形一词,\bquadrilateral\b,115,4,4,120,94,93
+6,203,V,出现内角一词,\binterior angles?\b,115,97,41,120,86,85
+7,507,V,"明确写出 (−8,0)","\(\s*[-−]\s*8\s*,\s*0\s*\)",131,76,53,111,47,47
+8,507,V,"明确写出 (0,3)","\(\s*0\s*,\s*3\s*\)",131,46,35,111,81,76
+9,753,V,将水位写在右箱,"(?:water level|height of (?:the )?water) in the (?:right (?:container|box)|box|rectangular prism) (?:is |at ).{0,22}\bh\b",118,98,25,121,0,0
+10,267,V,出现顶点角 BAC 或 A 点角表述,(?:angle at (?:point )?A\b|angle\s*BAC\b|∠\s*BAC\b),120,77,19,81,59,1
+11,210,M,将共线 ABC 写成三角形,(?:triangles?|△|Δ)\s*ABC\b,123,74,48,98,41,15
+12,18,M,出现同旁内角表述,same.side interior|co.interior|consecutive interior,125,76,76,124,113,111
