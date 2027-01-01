@@ -1,6 +1,6 @@
 # 同一条链，答案如何改变
 
-[返回第 4.2.8 节](../../RSI4VLM.md#rq1-dz) · [主报告](REPORT_zh.md) · [逐轮答案](POSITIONS_zh.md) · [复评](REVIEW_zh.md)
+[返回第 4.4.2 节](../../RSI4VLM.md#rq1-dz) · [主报告](REPORT_zh.md) · [逐轮答案](POSITIONS_zh.md) · [复评](REVIEW_zh.md)
 
 ## 末轮哪些链只被一种方法答对
 

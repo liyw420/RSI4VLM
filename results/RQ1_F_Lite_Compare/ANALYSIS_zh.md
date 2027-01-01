@@ -1,6 +1,6 @@
 # MathVerse · F-Lite 独立读图能否改善递归推理？
 
-[返回第 4.2.7 节](../../RSI4VLM.md#rq1-f-lite) · [原生 RSI 的实验设置](../../RSI4VLM.md#rq1-mathverse)
+[返回第 4.4.1 节](../../RSI4VLM.md#rq1-f-lite) · [原生 RSI 的实验设置](../../RSI4VLM.md#rq1-mathverse)
 
 **结论**　F-Lite 更容易改动旧答案。240 条链中，11 轮都保留同一个错误选项的链数从原生 RSI 的 58 条降至 39 条，但全程答对的链数也从 170 条降至 143 条。末轮净多答对 2 条，尚不足以确认 F-Lite 稳定优于原生 RSI。
 

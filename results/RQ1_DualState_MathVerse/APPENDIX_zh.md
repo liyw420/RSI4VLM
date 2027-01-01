@@ -1,6 +1,6 @@
 # MathVerse · 原生 RSI 与 Dual-State RSI 逐链对照
 
-[返回第 4.2.4 节](../../RSI4VLM.md#rq1-dual-state) · [完整实验对照报告](REPORT_zh.md)
+[返回第 4.3.1 节](../../RSI4VLM.md#rq1-dual-state) · [完整实验对照报告](REPORT_zh.md)
 
 <a id="index"></a>
 

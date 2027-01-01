@@ -1,6 +1,6 @@
 # D+Z 提高了答对率，也改善了推理质量吗？
 
-[返回第 4.2.8 节](../../RSI4VLM.md#rq1-dz)
+[返回第 4.4.2 节](../../RSI4VLM.md#rq1-dz)
 
 **MathVerse Vision Intensive 四方法对比实验报告**  
 Qwen3-VL-2B-Instruct · 20 道题 · 每题 12 条链 · 共享首答及 10 轮后续求解 · 2027 年 1 月 1 日

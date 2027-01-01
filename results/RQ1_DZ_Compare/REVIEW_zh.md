@@ -1,6 +1,6 @@
 # 视觉证据和数学推导能否支持所选答案？
 
-[返回第 4.2.8 节](../../RSI4VLM.md#rq1-dz) · [主报告](REPORT_zh.md) · [逐题逐链逐轮答案](POSITIONS_zh.md) · [复评统计](review_stats.json)
+[返回第 4.4.2 节](../../RSI4VLM.md#rq1-dz) · [主报告](REPORT_zh.md) · [逐题逐链逐轮答案](POSITIONS_zh.md) · [复评统计](review_stats.json)
 
 本附录包含 **20 题 × 每题 2 条链 × 4 种方法，共 160 份末答**。复评在同一题号、同一链号上配对。选项对错的全量统计另见答案表，未抽中的位置不作语义评级。
 

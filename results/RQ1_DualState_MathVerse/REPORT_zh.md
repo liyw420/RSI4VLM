@@ -1,6 +1,6 @@
 # MathVerse · Dual-State RSI 与原生 RSI 实验对照报告
 
-[返回第 4.2.4 节](../../RSI4VLM.md#rq1-dual-state) · [逐题、逐链、逐轮附录](APPENDIX_zh.md) · [原生 RSI 实验报告](../RQ1_v3_Review/REPORT_zh.md)
+[返回第 4.3.1 节](../../RSI4VLM.md#rq1-dual-state) · [逐题、逐链、逐轮附录](APPENDIX_zh.md) · [原生 RSI 实验报告](../RQ1_v3_Review/REPORT_zh.md)
 
 [实验设置](#setup) · [逐轮趋势](#rounds) · [逐题汇总](#questions) · [正确答案的保留](#chains) · [历史与回退](#history) · [案例](#cases) · [评分与成本](#scores) · [结论边界](#limits)
 
@@ -197,4 +197,4 @@
 
 **数据说明**　本报告根据 `Comparison.md` 与 `Reader.html` 中的既有记录整理。两份记录中 20 题 × 12 链 × 11 轮 × 2 组的选项逐一核对一致。附录保留所有选项、各链收尾数、回退轮次与得分变化，未收录回答全文。
 
-[返回第 4.2.4 节](../../RSI4VLM.md#rq1-dual-state) · [打开逐链附录](APPENDIX_zh.md#index)
+[返回第 4.3.1 节](../../RSI4VLM.md#rq1-dual-state) · [打开逐链附录](APPENDIX_zh.md#index)
