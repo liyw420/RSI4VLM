@@ -1,0 +1,938 @@
+{
+  "n_questions": 20,
+  "n_paired": 40,
+  "n_answers": 160,
+  "seed": 42,
+  "arms": {
+    "DZ": {
+      "n": 40,
+      "correct": 31,
+      "forced": 4,
+      "joint": 14,
+      "supported": 14,
+      "O": {
+        "Y": 3,
+        "N": 15,
+        "U": 3,
+        "X": 19,
+        "applicable": 21,
+        "resolved": 18
+      },
+      "V": {
+        "Y": 17,
+        "N": 20,
+        "U": 3,
+        "X": 0,
+        "applicable": 40,
+        "resolved": 37
+      },
+      "M": {
+        "Y": 22,
+        "N": 18,
+        "U": 0,
+        "X": 0,
+        "applicable": 40,
+        "resolved": 40
+      },
+      "cross": {
+        "YY": 14,
+        "YN": 3,
+        "YU": 0,
+        "NY": 8,
+        "NN": 12,
+        "NU": 0,
+        "UY": 0,
+        "UN": 3,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 14,
+        "YN": 2,
+        "YU": 0,
+        "NY": 7,
+        "NN": 5,
+        "NU": 0,
+        "UY": 0,
+        "UN": 3,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 1,
+        "YU": 0,
+        "NY": 1,
+        "NN": 7,
+        "NU": 0,
+        "UY": 0,
+        "UN": 0,
+        "UU": 0
+      },
+      "unsupported_correct": 17,
+      "unknown_V_or_M": 3,
+      "loss": 9,
+      "invalid": 0,
+      "O_pass_V_fail": 0,
+      "O_fail_V_pass": 3,
+      "O_missing": 19
+    },
+    "L": {
+      "n": 40,
+      "correct": 29,
+      "forced": 7,
+      "joint": 12,
+      "supported": 12,
+      "O": {
+        "Y": 10,
+        "N": 27,
+        "U": 3,
+        "X": 0,
+        "applicable": 40,
+        "resolved": 37
+      },
+      "V": {
+        "Y": 12,
+        "N": 26,
+        "U": 2,
+        "X": 0,
+        "applicable": 40,
+        "resolved": 38
+      },
+      "M": {
+        "Y": 20,
+        "N": 20,
+        "U": 0,
+        "X": 0,
+        "applicable": 40,
+        "resolved": 40
+      },
+      "cross": {
+        "YY": 12,
+        "YN": 0,
+        "YU": 0,
+        "NY": 8,
+        "NN": 18,
+        "NU": 0,
+        "UY": 0,
+        "UN": 2,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 12,
+        "YN": 0,
+        "YU": 0,
+        "NY": 7,
+        "NN": 10,
+        "NU": 0,
+        "UY": 0,
+        "UN": 0,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 0,
+        "YU": 0,
+        "NY": 1,
+        "NN": 8,
+        "NU": 0,
+        "UY": 0,
+        "UN": 2,
+        "UU": 0
+      },
+      "unsupported_correct": 17,
+      "unknown_V_or_M": 2,
+      "loss": 11,
+      "invalid": 0,
+      "O_pass_V_fail": 3,
+      "O_fail_V_pass": 4,
+      "O_missing": 0
+    },
+    "I": {
+      "n": 40,
+      "correct": 31,
+      "forced": 10,
+      "joint": 11,
+      "supported": 11,
+      "O": {
+        "Y": 0,
+        "N": 0,
+        "U": 0,
+        "X": 40,
+        "applicable": 0,
+        "resolved": 0
+      },
+      "V": {
+        "Y": 14,
+        "N": 25,
+        "U": 1,
+        "X": 0,
+        "applicable": 40,
+        "resolved": 39
+      },
+      "M": {
+        "Y": 17,
+        "N": 23,
+        "U": 0,
+        "X": 0,
+        "applicable": 40,
+        "resolved": 40
+      },
+      "cross": {
+        "YY": 11,
+        "YN": 3,
+        "YU": 0,
+        "NY": 6,
+        "NN": 19,
+        "NU": 0,
+        "UY": 0,
+        "UN": 1,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 11,
+        "YN": 3,
+        "YU": 0,
+        "NY": 5,
+        "NN": 11,
+        "NU": 0,
+        "UY": 0,
+        "UN": 1,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 0,
+        "YU": 0,
+        "NY": 1,
+        "NN": 8,
+        "NU": 0,
+        "UY": 0,
+        "UN": 0,
+        "UU": 0
+      },
+      "unsupported_correct": 20,
+      "unknown_V_or_M": 1,
+      "loss": 9,
+      "invalid": 0,
+      "O_pass_V_fail": 0,
+      "O_fail_V_pass": 0,
+      "O_missing": 40
+    },
+    "R": {
+      "n": 40,
+      "correct": 28,
+      "forced": 3,
+      "joint": 15,
+      "supported": 15,
+      "O": {
+        "Y": 0,
+        "N": 0,
+        "U": 0,
+        "X": 40,
+        "applicable": 0,
+        "resolved": 0
+      },
+      "V": {
+        "Y": 17,
+        "N": 20,
+        "U": 3,
+        "X": 0,
+        "applicable": 40,
+        "resolved": 37
+      },
+      "M": {
+        "Y": 21,
+        "N": 19,
+        "U": 0,
+        "X": 0,
+        "applicable": 40,
+        "resolved": 40
+      },
+      "cross": {
+        "YY": 15,
+        "YN": 2,
+        "YU": 0,
+        "NY": 6,
+        "NN": 14,
+        "NU": 0,
+        "UY": 0,
+        "UN": 3,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 15,
+        "YN": 2,
+        "YU": 0,
+        "NY": 4,
+        "NN": 5,
+        "NU": 0,
+        "UY": 0,
+        "UN": 2,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 0,
+        "YU": 0,
+        "NY": 2,
+        "NN": 9,
+        "NU": 0,
+        "UY": 0,
+        "UN": 1,
+        "UU": 0
+      },
+      "unsupported_correct": 13,
+      "unknown_V_or_M": 3,
+      "loss": 12,
+      "invalid": 0,
+      "O_pass_V_fail": 0,
+      "O_fail_V_pass": 0,
+      "O_missing": 40
+    }
+  },
+  "paired": {
+    "L": {
+      "correct": {
+        "n": 40,
+        "both": 25,
+        "dz_only": 6,
+        "ref_only": 4,
+        "neither": 5,
+        "net": 2,
+        "diff_pp": 5.0,
+        "ci95_pp": [
+          -12.5,
+          25.0
+        ]
+      },
+      "V": {
+        "n": 40,
+        "both": 11,
+        "dz_only": 6,
+        "ref_only": 1,
+        "neither": 22,
+        "net": 5,
+        "diff_pp": 12.5,
+        "ci95_pp": [
+          0.0,
+          27.5
+        ]
+      },
+      "M": {
+        "n": 40,
+        "both": 17,
+        "dz_only": 5,
+        "ref_only": 3,
+        "neither": 15,
+        "net": 2,
+        "diff_pp": 5.0,
+        "ci95_pp": [
+          -10.0,
+          20.0
+        ]
+      },
+      "joint": {
+        "n": 40,
+        "both": 9,
+        "dz_only": 5,
+        "ref_only": 3,
+        "neither": 23,
+        "net": 2,
+        "diff_pp": 5.0,
+        "ci95_pp": [
+          -10.0,
+          20.0
+        ]
+      },
+      "supported": {
+        "n": 40,
+        "both": 9,
+        "dz_only": 5,
+        "ref_only": 3,
+        "neither": 23,
+        "net": 2,
+        "diff_pp": 5.0,
+        "ci95_pp": [
+          -10.0,
+          20.0
+        ]
+      }
+    },
+    "I": {
+      "correct": {
+        "n": 40,
+        "both": 26,
+        "dz_only": 5,
+        "ref_only": 5,
+        "neither": 4,
+        "net": 0,
+        "diff_pp": 0.0,
+        "ci95_pp": [
+          -12.5,
+          15.0
+        ]
+      },
+      "V": {
+        "n": 40,
+        "both": 11,
+        "dz_only": 6,
+        "ref_only": 3,
+        "neither": 20,
+        "net": 3,
+        "diff_pp": 7.5,
+        "ci95_pp": [
+          -5.0,
+          22.5
+        ]
+      },
+      "M": {
+        "n": 40,
+        "both": 13,
+        "dz_only": 9,
+        "ref_only": 4,
+        "neither": 14,
+        "net": 5,
+        "diff_pp": 12.5,
+        "ci95_pp": [
+          -7.5,
+          32.5
+        ]
+      },
+      "joint": {
+        "n": 40,
+        "both": 7,
+        "dz_only": 7,
+        "ref_only": 4,
+        "neither": 22,
+        "net": 3,
+        "diff_pp": 7.5,
+        "ci95_pp": [
+          -12.5,
+          27.5
+        ]
+      },
+      "supported": {
+        "n": 40,
+        "both": 7,
+        "dz_only": 7,
+        "ref_only": 4,
+        "neither": 22,
+        "net": 3,
+        "diff_pp": 7.5,
+        "ci95_pp": [
+          -12.5,
+          27.5
+        ]
+      }
+    },
+    "R": {
+      "correct": {
+        "n": 40,
+        "both": 26,
+        "dz_only": 5,
+        "ref_only": 2,
+        "neither": 7,
+        "net": 3,
+        "diff_pp": 7.5,
+        "ci95_pp": [
+          -5.0,
+          20.0
+        ]
+      },
+      "V": {
+        "n": 40,
+        "both": 14,
+        "dz_only": 3,
+        "ref_only": 3,
+        "neither": 20,
+        "net": 0,
+        "diff_pp": 0.0,
+        "ci95_pp": [
+          -10.0,
+          10.0
+        ]
+      },
+      "M": {
+        "n": 40,
+        "both": 19,
+        "dz_only": 3,
+        "ref_only": 2,
+        "neither": 16,
+        "net": 1,
+        "diff_pp": 2.5,
+        "ci95_pp": [
+          -5.0,
+          10.0
+        ]
+      },
+      "joint": {
+        "n": 40,
+        "both": 12,
+        "dz_only": 2,
+        "ref_only": 3,
+        "neither": 23,
+        "net": -1,
+        "diff_pp": -2.5,
+        "ci95_pp": [
+          -10.0,
+          5.0
+        ]
+      },
+      "supported": {
+        "n": 40,
+        "both": 12,
+        "dz_only": 2,
+        "ref_only": 3,
+        "neither": 23,
+        "net": -1,
+        "diff_pp": -2.5,
+        "ci95_pp": [
+          -10.0,
+          5.0
+        ]
+      }
+    }
+  },
+  "dz_sources": {
+    "base": {
+      "n": 19,
+      "correct": 19,
+      "forced": 1,
+      "joint": 9,
+      "supported": 9,
+      "O": {
+        "Y": 0,
+        "N": 0,
+        "U": 0,
+        "X": 19,
+        "applicable": 0,
+        "resolved": 0
+      },
+      "V": {
+        "Y": 11,
+        "N": 7,
+        "U": 1,
+        "X": 0,
+        "applicable": 19,
+        "resolved": 18
+      },
+      "M": {
+        "Y": 12,
+        "N": 7,
+        "U": 0,
+        "X": 0,
+        "applicable": 19,
+        "resolved": 19
+      },
+      "cross": {
+        "YY": 9,
+        "YN": 2,
+        "YU": 0,
+        "NY": 3,
+        "NN": 4,
+        "NU": 0,
+        "UY": 0,
+        "UN": 1,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 9,
+        "YN": 2,
+        "YU": 0,
+        "NY": 3,
+        "NN": 4,
+        "NU": 0,
+        "UY": 0,
+        "UN": 1,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 0,
+        "YU": 0,
+        "NY": 0,
+        "NN": 0,
+        "NU": 0,
+        "UY": 0,
+        "UN": 0,
+        "UU": 0
+      },
+      "unsupported_correct": 10,
+      "unknown_V_or_M": 1,
+      "loss": 0,
+      "invalid": 0,
+      "O_pass_V_fail": 0,
+      "O_fail_V_pass": 0,
+      "O_missing": 19
+    },
+    "intervening": {
+      "n": 10,
+      "correct": 8,
+      "forced": 1,
+      "joint": 4,
+      "supported": 4,
+      "O": {
+        "Y": 3,
+        "N": 5,
+        "U": 2,
+        "X": 0,
+        "applicable": 10,
+        "resolved": 8
+      },
+      "V": {
+        "Y": 4,
+        "N": 5,
+        "U": 1,
+        "X": 0,
+        "applicable": 10,
+        "resolved": 9
+      },
+      "M": {
+        "Y": 6,
+        "N": 4,
+        "U": 0,
+        "X": 0,
+        "applicable": 10,
+        "resolved": 10
+      },
+      "cross": {
+        "YY": 4,
+        "YN": 0,
+        "YU": 0,
+        "NY": 2,
+        "NN": 3,
+        "NU": 0,
+        "UY": 0,
+        "UN": 1,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 4,
+        "YN": 0,
+        "YU": 0,
+        "NY": 2,
+        "NN": 1,
+        "NU": 0,
+        "UY": 0,
+        "UN": 1,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 0,
+        "YU": 0,
+        "NY": 0,
+        "NN": 2,
+        "NU": 0,
+        "UY": 0,
+        "UN": 0,
+        "UU": 0
+      },
+      "unsupported_correct": 4,
+      "unknown_V_or_M": 1,
+      "loss": 2,
+      "invalid": 0,
+      "O_pass_V_fail": 0,
+      "O_fail_V_pass": 1,
+      "O_missing": 0
+    },
+    "fresh": {
+      "n": 11,
+      "correct": 4,
+      "forced": 2,
+      "joint": 1,
+      "supported": 1,
+      "O": {
+        "Y": 0,
+        "N": 10,
+        "U": 1,
+        "X": 0,
+        "applicable": 11,
+        "resolved": 10
+      },
+      "V": {
+        "Y": 2,
+        "N": 8,
+        "U": 1,
+        "X": 0,
+        "applicable": 11,
+        "resolved": 10
+      },
+      "M": {
+        "Y": 4,
+        "N": 7,
+        "U": 0,
+        "X": 0,
+        "applicable": 11,
+        "resolved": 11
+      },
+      "cross": {
+        "YY": 1,
+        "YN": 1,
+        "YU": 0,
+        "NY": 3,
+        "NN": 5,
+        "NU": 0,
+        "UY": 0,
+        "UN": 1,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 1,
+        "YN": 0,
+        "YU": 0,
+        "NY": 2,
+        "NN": 0,
+        "NU": 0,
+        "UY": 0,
+        "UN": 1,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 1,
+        "YU": 0,
+        "NY": 1,
+        "NN": 5,
+        "NU": 0,
+        "UY": 0,
+        "UN": 0,
+        "UU": 0
+      },
+      "unsupported_correct": 3,
+      "unknown_V_or_M": 1,
+      "loss": 7,
+      "invalid": 0,
+      "O_pass_V_fail": 0,
+      "O_fail_V_pass": 2,
+      "O_missing": 0
+    },
+    "post_base": {
+      "n": 21,
+      "correct": 12,
+      "forced": 3,
+      "joint": 5,
+      "supported": 5,
+      "O": {
+        "Y": 3,
+        "N": 15,
+        "U": 3,
+        "X": 0,
+        "applicable": 21,
+        "resolved": 18
+      },
+      "V": {
+        "Y": 6,
+        "N": 13,
+        "U": 2,
+        "X": 0,
+        "applicable": 21,
+        "resolved": 19
+      },
+      "M": {
+        "Y": 10,
+        "N": 11,
+        "U": 0,
+        "X": 0,
+        "applicable": 21,
+        "resolved": 21
+      },
+      "cross": {
+        "YY": 5,
+        "YN": 1,
+        "YU": 0,
+        "NY": 5,
+        "NN": 8,
+        "NU": 0,
+        "UY": 0,
+        "UN": 2,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 5,
+        "YN": 0,
+        "YU": 0,
+        "NY": 4,
+        "NN": 1,
+        "NU": 0,
+        "UY": 0,
+        "UN": 2,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 1,
+        "YU": 0,
+        "NY": 1,
+        "NN": 7,
+        "NU": 0,
+        "UY": 0,
+        "UN": 0,
+        "UU": 0
+      },
+      "unsupported_correct": 7,
+      "unknown_V_or_M": 2,
+      "loss": 9,
+      "invalid": 0,
+      "O_pass_V_fail": 0,
+      "O_fail_V_pass": 3,
+      "O_missing": 0
+    }
+  },
+  "matched_O": {
+    "DZ": {
+      "n": 21,
+      "correct": 12,
+      "forced": 3,
+      "joint": 5,
+      "supported": 5,
+      "O": {
+        "Y": 3,
+        "N": 15,
+        "U": 3,
+        "X": 0,
+        "applicable": 21,
+        "resolved": 18
+      },
+      "V": {
+        "Y": 6,
+        "N": 13,
+        "U": 2,
+        "X": 0,
+        "applicable": 21,
+        "resolved": 19
+      },
+      "M": {
+        "Y": 10,
+        "N": 11,
+        "U": 0,
+        "X": 0,
+        "applicable": 21,
+        "resolved": 21
+      },
+      "cross": {
+        "YY": 5,
+        "YN": 1,
+        "YU": 0,
+        "NY": 5,
+        "NN": 8,
+        "NU": 0,
+        "UY": 0,
+        "UN": 2,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 5,
+        "YN": 0,
+        "YU": 0,
+        "NY": 4,
+        "NN": 1,
+        "NU": 0,
+        "UY": 0,
+        "UN": 2,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 1,
+        "YU": 0,
+        "NY": 1,
+        "NN": 7,
+        "NU": 0,
+        "UY": 0,
+        "UN": 0,
+        "UU": 0
+      },
+      "unsupported_correct": 7,
+      "unknown_V_or_M": 2,
+      "loss": 9,
+      "invalid": 0,
+      "O_pass_V_fail": 0,
+      "O_fail_V_pass": 3,
+      "O_missing": 0
+    },
+    "L": {
+      "n": 21,
+      "correct": 10,
+      "forced": 5,
+      "joint": 5,
+      "supported": 5,
+      "O": {
+        "Y": 2,
+        "N": 17,
+        "U": 2,
+        "X": 0,
+        "applicable": 21,
+        "resolved": 19
+      },
+      "V": {
+        "Y": 5,
+        "N": 14,
+        "U": 2,
+        "X": 0,
+        "applicable": 21,
+        "resolved": 19
+      },
+      "M": {
+        "Y": 9,
+        "N": 12,
+        "U": 0,
+        "X": 0,
+        "applicable": 21,
+        "resolved": 21
+      },
+      "cross": {
+        "YY": 5,
+        "YN": 0,
+        "YU": 0,
+        "NY": 4,
+        "NN": 10,
+        "NU": 0,
+        "UY": 0,
+        "UN": 2,
+        "UU": 0
+      },
+      "correct_cross": {
+        "YY": 5,
+        "YN": 0,
+        "YU": 0,
+        "NY": 3,
+        "NN": 2,
+        "NU": 0,
+        "UY": 0,
+        "UN": 0,
+        "UU": 0
+      },
+      "loss_cross": {
+        "YY": 0,
+        "YN": 0,
+        "YU": 0,
+        "NY": 1,
+        "NN": 8,
+        "NU": 0,
+        "UY": 0,
+        "UN": 2,
+        "UU": 0
+      },
+      "unsupported_correct": 5,
+      "unknown_V_or_M": 2,
+      "loss": 11,
+      "invalid": 0,
+      "O_pass_V_fail": 0,
+      "O_fail_V_pass": 2,
+      "O_missing": 0
+    }
+  },
+  "codes": {
+    "O": "independent visual observation",
+    "V": "visual premises used",
+    "M": "conditional mathematical reasoning",
+    "joint": "V=Y and M=Y",
+    "supported": "correct and V=Y and M=Y",
+    "cross": "first V then M",
+    "Y": "pass",
+    "N": "error",
+    "U": "uncertain",
+    "X": "not applicable"
+  },
+  "intervals": "10000 paired question bootstrap draws, random.Random(42), percentile interval, percentage points"
+}

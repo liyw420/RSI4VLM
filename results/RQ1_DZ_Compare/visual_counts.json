@@ -1,0 +1,1164 @@
+{
+  "coverage": {
+    "756": {
+      "active": 42,
+      "carried": 78
+    },
+    "267": {
+      "active": 81,
+      "carried": 39
+    },
+    "597": {
+      "active": 0,
+      "carried": 120
+    }
+  },
+  "signals": {
+    "756_3": {
+      "all": {
+        "DZ": {
+          "n": 42,
+          "read": {
+            "C": 24,
+            "E": 0,
+            "B": 0,
+            "U": 18,
+            "clear": 24
+          },
+          "solve": {
+            "C": 8,
+            "E": 2,
+            "B": 28,
+            "U": 4,
+            "clear": 10
+          },
+          "number_full": 42,
+          "number_not_full": 0,
+          "transmitted": 41,
+          "answer_correct": 20,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 24,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 2
+        },
+        "L": {
+          "n": 42,
+          "read": {
+            "C": 38,
+            "E": 3,
+            "B": 1,
+            "U": 0,
+            "clear": 41
+          },
+          "solve": {
+            "C": 22,
+            "E": 5,
+            "B": 13,
+            "U": 2,
+            "clear": 27
+          },
+          "number_full": 42,
+          "number_not_full": 0,
+          "transmitted": 42,
+          "answer_correct": 27,
+          "invalid": 0,
+          "error_forwarded": 3,
+          "correct_forwarded": 38,
+          "same_error": 2,
+          "same_error_lost": 1,
+          "same_error_invalid": 0,
+          "same_error_prior": 1,
+          "error_to_right": 1,
+          "right_to_error": 3,
+          "solve_error_lost": 3
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 3,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 1,
+            "l_only_error": 4,
+            "both_error": 1
+          }
+        }
+      },
+      "even": {
+        "DZ": {
+          "n": 21,
+          "read": {
+            "C": 3,
+            "E": 0,
+            "B": 0,
+            "U": 18,
+            "clear": 3
+          },
+          "solve": {
+            "C": 3,
+            "E": 2,
+            "B": 13,
+            "U": 3,
+            "clear": 5
+          },
+          "number_full": 21,
+          "number_not_full": 0,
+          "transmitted": 20,
+          "answer_correct": 9,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 3,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 2
+        },
+        "L": {
+          "n": 21,
+          "read": {
+            "C": 17,
+            "E": 3,
+            "B": 1,
+            "U": 0,
+            "clear": 20
+          },
+          "solve": {
+            "C": 10,
+            "E": 3,
+            "B": 7,
+            "U": 1,
+            "clear": 13
+          },
+          "number_full": 21,
+          "number_not_full": 0,
+          "transmitted": 21,
+          "answer_correct": 13,
+          "invalid": 0,
+          "error_forwarded": 3,
+          "correct_forwarded": 17,
+          "same_error": 2,
+          "same_error_lost": 1,
+          "same_error_invalid": 0,
+          "same_error_prior": 1,
+          "error_to_right": 1,
+          "right_to_error": 1,
+          "solve_error_lost": 2
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 3,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 1,
+            "l_only_error": 2,
+            "both_error": 1
+          }
+        }
+      },
+      "odd": {
+        "DZ": {
+          "n": 21,
+          "read": {
+            "C": 21,
+            "E": 0,
+            "B": 0,
+            "U": 0,
+            "clear": 21
+          },
+          "solve": {
+            "C": 5,
+            "E": 0,
+            "B": 15,
+            "U": 1,
+            "clear": 5
+          },
+          "number_full": 21,
+          "number_not_full": 0,
+          "transmitted": 21,
+          "answer_correct": 11,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 21,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "L": {
+          "n": 21,
+          "read": {
+            "C": 21,
+            "E": 0,
+            "B": 0,
+            "U": 0,
+            "clear": 21
+          },
+          "solve": {
+            "C": 12,
+            "E": 2,
+            "B": 6,
+            "U": 1,
+            "clear": 14
+          },
+          "number_full": 21,
+          "number_not_full": 0,
+          "transmitted": 21,
+          "answer_correct": 14,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 21,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 2,
+          "solve_error_lost": 1
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 0,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 0,
+            "l_only_error": 2,
+            "both_error": 0
+          }
+        }
+      },
+      "even_full_digit": {
+        "DZ": {
+          "n": 21,
+          "read": {
+            "C": 3,
+            "E": 0,
+            "B": 0,
+            "U": 18,
+            "clear": 3
+          },
+          "solve": {
+            "C": 3,
+            "E": 2,
+            "B": 13,
+            "U": 3,
+            "clear": 5
+          },
+          "number_full": 21,
+          "number_not_full": 0,
+          "transmitted": 20,
+          "answer_correct": 9,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 3,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 2
+        },
+        "L": {
+          "n": 21,
+          "read": {
+            "C": 17,
+            "E": 3,
+            "B": 1,
+            "U": 0,
+            "clear": 20
+          },
+          "solve": {
+            "C": 10,
+            "E": 3,
+            "B": 7,
+            "U": 1,
+            "clear": 13
+          },
+          "number_full": 21,
+          "number_not_full": 0,
+          "transmitted": 21,
+          "answer_correct": 13,
+          "invalid": 0,
+          "error_forwarded": 3,
+          "correct_forwarded": 17,
+          "same_error": 2,
+          "same_error_lost": 1,
+          "same_error_invalid": 0,
+          "same_error_prior": 1,
+          "error_to_right": 1,
+          "right_to_error": 1,
+          "solve_error_lost": 2
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 3,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 1,
+            "l_only_error": 2,
+            "both_error": 1
+          }
+        }
+      },
+      "even_partial_digit": {
+        "DZ": {
+          "n": 0,
+          "read": {
+            "C": 0,
+            "E": 0,
+            "B": 0,
+            "U": 0,
+            "clear": 0
+          },
+          "solve": {
+            "C": 0,
+            "E": 0,
+            "B": 0,
+            "U": 0,
+            "clear": 0
+          },
+          "number_full": 0,
+          "number_not_full": 0,
+          "transmitted": 0,
+          "answer_correct": 0,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 0,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "L": {
+          "n": 0,
+          "read": {
+            "C": 0,
+            "E": 0,
+            "B": 0,
+            "U": 0,
+            "clear": 0
+          },
+          "solve": {
+            "C": 0,
+            "E": 0,
+            "B": 0,
+            "U": 0,
+            "clear": 0
+          },
+          "number_full": 0,
+          "number_not_full": 0,
+          "transmitted": 0,
+          "answer_correct": 0,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 0,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 0,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 0,
+            "l_only_error": 0,
+            "both_error": 0
+          }
+        }
+      }
+    },
+    "756_2": {
+      "all": {
+        "DZ": {
+          "n": 42,
+          "read": {
+            "C": 21,
+            "E": 0,
+            "B": 0,
+            "U": 21,
+            "clear": 21
+          },
+          "solve": {
+            "C": 37,
+            "E": 0,
+            "B": 1,
+            "U": 4,
+            "clear": 37
+          },
+          "number_full": 27,
+          "number_not_full": 15,
+          "transmitted": 41,
+          "answer_correct": 20,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 21,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "L": {
+          "n": 42,
+          "read": {
+            "C": 37,
+            "E": 2,
+            "B": 0,
+            "U": 3,
+            "clear": 39
+          },
+          "solve": {
+            "C": 36,
+            "E": 1,
+            "B": 1,
+            "U": 4,
+            "clear": 37
+          },
+          "number_full": 42,
+          "number_not_full": 0,
+          "transmitted": 42,
+          "answer_correct": 27,
+          "invalid": 0,
+          "error_forwarded": 2,
+          "correct_forwarded": 37,
+          "same_error": 1,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 1,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 2,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 0,
+            "l_only_error": 1,
+            "both_error": 0
+          }
+        }
+      },
+      "even": {
+        "DZ": {
+          "n": 21,
+          "read": {
+            "C": 0,
+            "E": 0,
+            "B": 0,
+            "U": 21,
+            "clear": 0
+          },
+          "solve": {
+            "C": 17,
+            "E": 0,
+            "B": 1,
+            "U": 3,
+            "clear": 17
+          },
+          "number_full": 6,
+          "number_not_full": 15,
+          "transmitted": 20,
+          "answer_correct": 9,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 0,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "L": {
+          "n": 21,
+          "read": {
+            "C": 16,
+            "E": 2,
+            "B": 0,
+            "U": 3,
+            "clear": 18
+          },
+          "solve": {
+            "C": 17,
+            "E": 1,
+            "B": 1,
+            "U": 2,
+            "clear": 18
+          },
+          "number_full": 21,
+          "number_not_full": 0,
+          "transmitted": 21,
+          "answer_correct": 13,
+          "invalid": 0,
+          "error_forwarded": 2,
+          "correct_forwarded": 16,
+          "same_error": 1,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 1,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 2,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 0,
+            "l_only_error": 1,
+            "both_error": 0
+          }
+        }
+      },
+      "odd": {
+        "DZ": {
+          "n": 21,
+          "read": {
+            "C": 21,
+            "E": 0,
+            "B": 0,
+            "U": 0,
+            "clear": 21
+          },
+          "solve": {
+            "C": 20,
+            "E": 0,
+            "B": 0,
+            "U": 1,
+            "clear": 20
+          },
+          "number_full": 21,
+          "number_not_full": 0,
+          "transmitted": 21,
+          "answer_correct": 11,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 21,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "L": {
+          "n": 21,
+          "read": {
+            "C": 21,
+            "E": 0,
+            "B": 0,
+            "U": 0,
+            "clear": 21
+          },
+          "solve": {
+            "C": 19,
+            "E": 0,
+            "B": 0,
+            "U": 2,
+            "clear": 19
+          },
+          "number_full": 21,
+          "number_not_full": 0,
+          "transmitted": 21,
+          "answer_correct": 14,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 21,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 0,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 0,
+            "l_only_error": 0,
+            "both_error": 0
+          }
+        }
+      },
+      "even_full_digit": {
+        "DZ": {
+          "n": 6,
+          "read": {
+            "C": 0,
+            "E": 0,
+            "B": 0,
+            "U": 6,
+            "clear": 0
+          },
+          "solve": {
+            "C": 5,
+            "E": 0,
+            "B": 0,
+            "U": 1,
+            "clear": 5
+          },
+          "number_full": 6,
+          "number_not_full": 0,
+          "transmitted": 5,
+          "answer_correct": 2,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 0,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "L": {
+          "n": 6,
+          "read": {
+            "C": 4,
+            "E": 1,
+            "B": 0,
+            "U": 1,
+            "clear": 5
+          },
+          "solve": {
+            "C": 5,
+            "E": 1,
+            "B": 0,
+            "U": 0,
+            "clear": 6
+          },
+          "number_full": 6,
+          "number_not_full": 0,
+          "transmitted": 6,
+          "answer_correct": 3,
+          "invalid": 0,
+          "error_forwarded": 1,
+          "correct_forwarded": 4,
+          "same_error": 1,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 1,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 0,
+            "l_only_error": 1,
+            "both_error": 0
+          }
+        }
+      },
+      "even_partial_digit": {
+        "DZ": {
+          "n": 15,
+          "read": {
+            "C": 0,
+            "E": 0,
+            "B": 0,
+            "U": 15,
+            "clear": 0
+          },
+          "solve": {
+            "C": 12,
+            "E": 0,
+            "B": 1,
+            "U": 2,
+            "clear": 12
+          },
+          "number_full": 0,
+          "number_not_full": 15,
+          "transmitted": 15,
+          "answer_correct": 7,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 0,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "L": {
+          "n": 15,
+          "read": {
+            "C": 12,
+            "E": 1,
+            "B": 0,
+            "U": 2,
+            "clear": 13
+          },
+          "solve": {
+            "C": 12,
+            "E": 0,
+            "B": 1,
+            "U": 2,
+            "clear": 12
+          },
+          "number_full": 15,
+          "number_not_full": 0,
+          "transmitted": 15,
+          "answer_correct": 10,
+          "invalid": 0,
+          "error_forwarded": 1,
+          "correct_forwarded": 12,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 1,
+          "right_to_error": 0,
+          "solve_error_lost": 0
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 1,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 0,
+            "l_only_error": 0,
+            "both_error": 0
+          }
+        }
+      }
+    },
+    "267_122": {
+      "all": {
+        "DZ": {
+          "n": 81,
+          "read": {
+            "C": 10,
+            "E": 29,
+            "B": 0,
+            "U": 42,
+            "clear": 39
+          },
+          "solve": {
+            "C": 19,
+            "E": 42,
+            "B": 3,
+            "U": 17,
+            "clear": 61
+          },
+          "number_full": 50,
+          "number_not_full": 31,
+          "transmitted": 80,
+          "answer_correct": 43,
+          "invalid": 0,
+          "error_forwarded": 28,
+          "correct_forwarded": 10,
+          "same_error": 21,
+          "same_error_lost": 16,
+          "same_error_invalid": 0,
+          "same_error_prior": 12,
+          "error_to_right": 3,
+          "right_to_error": 3,
+          "solve_error_lost": 31
+        },
+        "L": {
+          "n": 81,
+          "read": {
+            "C": 20,
+            "E": 46,
+            "B": 0,
+            "U": 15,
+            "clear": 66
+          },
+          "solve": {
+            "C": 8,
+            "E": 58,
+            "B": 1,
+            "U": 14,
+            "clear": 66
+          },
+          "number_full": 81,
+          "number_not_full": 0,
+          "transmitted": 80,
+          "answer_correct": 34,
+          "invalid": 0,
+          "error_forwarded": 45,
+          "correct_forwarded": 20,
+          "same_error": 36,
+          "same_error_lost": 24,
+          "same_error_invalid": 0,
+          "same_error_prior": 24,
+          "error_to_right": 1,
+          "right_to_error": 12,
+          "solve_error_lost": 40
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 2,
+            "l_only_error": 19,
+            "both_error": 27
+          },
+          "solve": {
+            "dz_only_error": 7,
+            "l_only_error": 23,
+            "both_error": 35
+          }
+        }
+      },
+      "even": {
+        "DZ": {
+          "n": 42,
+          "read": {
+            "C": 1,
+            "E": 6,
+            "B": 0,
+            "U": 35,
+            "clear": 7
+          },
+          "solve": {
+            "C": 9,
+            "E": 19,
+            "B": 2,
+            "U": 12,
+            "clear": 28
+          },
+          "number_full": 11,
+          "number_not_full": 31,
+          "transmitted": 42,
+          "answer_correct": 24,
+          "invalid": 0,
+          "error_forwarded": 6,
+          "correct_forwarded": 1,
+          "same_error": 4,
+          "same_error_lost": 2,
+          "same_error_invalid": 0,
+          "same_error_prior": 2,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 13
+        },
+        "L": {
+          "n": 42,
+          "read": {
+            "C": 11,
+            "E": 23,
+            "B": 0,
+            "U": 8,
+            "clear": 34
+          },
+          "solve": {
+            "C": 5,
+            "E": 29,
+            "B": 1,
+            "U": 7,
+            "clear": 34
+          },
+          "number_full": 42,
+          "number_not_full": 0,
+          "transmitted": 42,
+          "answer_correct": 18,
+          "invalid": 0,
+          "error_forwarded": 23,
+          "correct_forwarded": 11,
+          "same_error": 18,
+          "same_error_lost": 13,
+          "same_error_invalid": 0,
+          "same_error_prior": 12,
+          "error_to_right": 1,
+          "right_to_error": 6,
+          "solve_error_lost": 21
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 2,
+            "l_only_error": 19,
+            "both_error": 4
+          },
+          "solve": {
+            "dz_only_error": 3,
+            "l_only_error": 13,
+            "both_error": 16
+          }
+        }
+      },
+      "odd": {
+        "DZ": {
+          "n": 39,
+          "read": {
+            "C": 9,
+            "E": 23,
+            "B": 0,
+            "U": 7,
+            "clear": 32
+          },
+          "solve": {
+            "C": 10,
+            "E": 23,
+            "B": 1,
+            "U": 5,
+            "clear": 33
+          },
+          "number_full": 39,
+          "number_not_full": 0,
+          "transmitted": 38,
+          "answer_correct": 19,
+          "invalid": 0,
+          "error_forwarded": 22,
+          "correct_forwarded": 9,
+          "same_error": 17,
+          "same_error_lost": 14,
+          "same_error_invalid": 0,
+          "same_error_prior": 10,
+          "error_to_right": 3,
+          "right_to_error": 3,
+          "solve_error_lost": 18
+        },
+        "L": {
+          "n": 39,
+          "read": {
+            "C": 9,
+            "E": 23,
+            "B": 0,
+            "U": 7,
+            "clear": 32
+          },
+          "solve": {
+            "C": 3,
+            "E": 29,
+            "B": 0,
+            "U": 7,
+            "clear": 32
+          },
+          "number_full": 39,
+          "number_not_full": 0,
+          "transmitted": 38,
+          "answer_correct": 16,
+          "invalid": 0,
+          "error_forwarded": 22,
+          "correct_forwarded": 9,
+          "same_error": 18,
+          "same_error_lost": 11,
+          "same_error_invalid": 0,
+          "same_error_prior": 12,
+          "error_to_right": 0,
+          "right_to_error": 6,
+          "solve_error_lost": 19
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 0,
+            "both_error": 23
+          },
+          "solve": {
+            "dz_only_error": 4,
+            "l_only_error": 10,
+            "both_error": 19
+          }
+        }
+      },
+      "even_full_digit": {
+        "DZ": {
+          "n": 11,
+          "read": {
+            "C": 1,
+            "E": 6,
+            "B": 0,
+            "U": 4,
+            "clear": 7
+          },
+          "solve": {
+            "C": 1,
+            "E": 5,
+            "B": 1,
+            "U": 4,
+            "clear": 6
+          },
+          "number_full": 11,
+          "number_not_full": 0,
+          "transmitted": 11,
+          "answer_correct": 5,
+          "invalid": 0,
+          "error_forwarded": 6,
+          "correct_forwarded": 1,
+          "same_error": 4,
+          "same_error_lost": 2,
+          "same_error_invalid": 0,
+          "same_error_prior": 2,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 3
+        },
+        "L": {
+          "n": 11,
+          "read": {
+            "C": 2,
+            "E": 7,
+            "B": 0,
+            "U": 2,
+            "clear": 9
+          },
+          "solve": {
+            "C": 0,
+            "E": 7,
+            "B": 1,
+            "U": 3,
+            "clear": 7
+          },
+          "number_full": 11,
+          "number_not_full": 0,
+          "transmitted": 11,
+          "answer_correct": 5,
+          "invalid": 0,
+          "error_forwarded": 7,
+          "correct_forwarded": 2,
+          "same_error": 5,
+          "same_error_lost": 3,
+          "same_error_invalid": 0,
+          "same_error_prior": 2,
+          "error_to_right": 0,
+          "right_to_error": 1,
+          "solve_error_lost": 5
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 2,
+            "l_only_error": 3,
+            "both_error": 4
+          },
+          "solve": {
+            "dz_only_error": 1,
+            "l_only_error": 3,
+            "both_error": 4
+          }
+        }
+      },
+      "even_partial_digit": {
+        "DZ": {
+          "n": 31,
+          "read": {
+            "C": 0,
+            "E": 0,
+            "B": 0,
+            "U": 31,
+            "clear": 0
+          },
+          "solve": {
+            "C": 8,
+            "E": 14,
+            "B": 1,
+            "U": 8,
+            "clear": 22
+          },
+          "number_full": 0,
+          "number_not_full": 31,
+          "transmitted": 31,
+          "answer_correct": 19,
+          "invalid": 0,
+          "error_forwarded": 0,
+          "correct_forwarded": 0,
+          "same_error": 0,
+          "same_error_lost": 0,
+          "same_error_invalid": 0,
+          "same_error_prior": 0,
+          "error_to_right": 0,
+          "right_to_error": 0,
+          "solve_error_lost": 10
+        },
+        "L": {
+          "n": 31,
+          "read": {
+            "C": 9,
+            "E": 16,
+            "B": 0,
+            "U": 6,
+            "clear": 25
+          },
+          "solve": {
+            "C": 5,
+            "E": 22,
+            "B": 0,
+            "U": 4,
+            "clear": 27
+          },
+          "number_full": 31,
+          "number_not_full": 0,
+          "transmitted": 31,
+          "answer_correct": 13,
+          "invalid": 0,
+          "error_forwarded": 16,
+          "correct_forwarded": 9,
+          "same_error": 13,
+          "same_error_lost": 10,
+          "same_error_invalid": 0,
+          "same_error_prior": 10,
+          "error_to_right": 1,
+          "right_to_error": 5,
+          "solve_error_lost": 16
+        },
+        "paired": {
+          "read": {
+            "dz_only_error": 0,
+            "l_only_error": 16,
+            "both_error": 0
+          },
+          "solve": {
+            "dz_only_error": 2,
+            "l_only_error": 10,
+            "both_error": 12
+          }
+        }
+      }
+    }
+  }
+}

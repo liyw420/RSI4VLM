@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="692" viewBox="0 0 1160 692" role="img" aria-labelledby="title desc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">四种方法的逐轮答案准确率</title><desc id="desc">首轮均为 71.25%。末轮 D+Z 为 76.25%，F-Lite 为 74.58%，原生 RSI 为 73.75%，独立采样为 68.33%。</desc>
+<rect x="0.00" y="0.00" width="1160.00" height="692.00" fill="#FFFFFF" rx="0"/>
+<text x="39.00" y="49.00" font-size="30" fill="#182E43" text-anchor="start" font-weight="700">四种方法的逐轮答案准确率</text>
+<text x="39.00" y="83.00" font-size="18" fill="#506479" text-anchor="start" font-weight="400">每轮 20 题 × 12 链，未解析计错。D+Z 保留已停链的答案。独立采样取当轮选项。</text>
+<line x1="101.00" y1="439.00" x2="899.00" y2="439.00" stroke="#DCE5ED" stroke-width="1"/>
+<text x="88.00" y="445.00" font-size="17" fill="#506479" text-anchor="end" font-weight="400">60%</text>
+<line x1="101.00" y1="376.60" x2="899.00" y2="376.60" stroke="#DCE5ED" stroke-width="1"/>
+<text x="88.00" y="382.60" font-size="17" fill="#506479" text-anchor="end" font-weight="400">64%</text>
+<line x1="101.00" y1="314.20" x2="899.00" y2="314.20" stroke="#DCE5ED" stroke-width="1"/>
+<text x="88.00" y="320.20" font-size="17" fill="#506479" text-anchor="end" font-weight="400">68%</text>
+<line x1="101.00" y1="251.80" x2="899.00" y2="251.80" stroke="#DCE5ED" stroke-width="1"/>
+<text x="88.00" y="257.80" font-size="17" fill="#506479" text-anchor="end" font-weight="400">72%</text>
+<line x1="101.00" y1="189.40" x2="899.00" y2="189.40" stroke="#DCE5ED" stroke-width="1"/>
+<text x="88.00" y="195.40" font-size="17" fill="#506479" text-anchor="end" font-weight="400">76%</text>
+<line x1="101.00" y1="127.00" x2="899.00" y2="127.00" stroke="#DCE5ED" stroke-width="1"/>
+<text x="88.00" y="133.00" font-size="17" fill="#506479" text-anchor="end" font-weight="400">80%</text>
+<text x="946.00" y="128.00" font-size="17" fill="#506479" text-anchor="start" font-weight="400">第 11 轮准确率</text>
+<polyline points="111.00,263.50 189.00,400.00 267.00,328.50 345.00,348.00 423.00,296.00 501.00,315.50 579.00,348.00 657.00,309.00 735.00,283.00 813.00,374.00 891.00,309.00" fill="none" stroke="#735096" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+<polyline points="111.00,263.50 189.00,244.00 267.00,237.50 345.00,231.00 423.00,224.50 501.00,224.50 579.00,224.50 657.00,224.50 735.00,224.50 813.00,224.50 891.00,224.50" fill="none" stroke="#365FBB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 5"/>
+<polyline points="111.00,263.50 189.00,263.50 267.00,263.50 345.00,270.00 423.00,270.00 501.00,237.50 579.00,237.50 657.00,231.00 735.00,237.50 813.00,198.50 891.00,211.50" fill="none" stroke="#B45612" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="111.00,263.50 189.00,231.00 267.00,198.50 345.00,185.50 423.00,179.00 501.00,166.00 579.00,172.50 657.00,166.00 735.00,172.50 813.00,166.00 891.00,185.50" fill="none" stroke="#00776A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="189.00,393.00 195.00,405.00 183.00,405.00" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="267.00,321.50 273.00,333.50 261.00,333.50" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="345.00,341.00 351.00,353.00 339.00,353.00" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="423.00,289.00 429.00,301.00 417.00,301.00" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="501.00,308.50 507.00,320.50 495.00,320.50" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="579.00,341.00 585.00,353.00 573.00,353.00" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="657.00,302.00 663.00,314.00 651.00,314.00" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="735.00,276.00 741.00,288.00 729.00,288.00" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="813.00,367.00 819.00,379.00 807.00,379.00" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="891.00,302.00 897.00,314.00 885.00,314.00" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="184.00" y="239.00" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="262.00" y="232.50" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="340.00" y="226.00" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="418.00" y="219.50" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="496.00" y="219.50" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="574.00" y="219.50" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="652.00" y="219.50" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="730.00" y="219.50" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="808.00" y="219.50" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="886.00" y="219.50" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="189.00,256.50 196.00,263.50 189.00,270.50 182.00,263.50" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="267.00,256.50 274.00,263.50 267.00,270.50 260.00,263.50" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="345.00,263.00 352.00,270.00 345.00,277.00 338.00,270.00" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="423.00,263.00 430.00,270.00 423.00,277.00 416.00,270.00" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="501.00,230.50 508.00,237.50 501.00,244.50 494.00,237.50" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="579.00,230.50 586.00,237.50 579.00,244.50 572.00,237.50" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="657.00,224.00 664.00,231.00 657.00,238.00 650.00,231.00" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="735.00,230.50 742.00,237.50 735.00,244.50 728.00,237.50" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="813.00,191.50 820.00,198.50 813.00,205.50 806.00,198.50" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<polygon points="891.00,204.50 898.00,211.50 891.00,218.50 884.00,211.50" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="189.00" cy="231.00" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="267.00" cy="198.50" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="345.00" cy="185.50" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="423.00" cy="179.00" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="501.00" cy="166.00" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="579.00" cy="172.50" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="657.00" cy="166.00" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="735.00" cy="172.50" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="813.00" cy="166.00" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="891.00" cy="185.50" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="111" cy="263.50" r="6.4" fill="#182E43" stroke="white" stroke-width="2"/>
+<text x="112.00" y="238.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">共享首答</text>
+<polyline points="891.00,185.50 903.00,185.50 927.00,172.00 935.00,172.00" fill="none" stroke="#00776A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="947.00" y="179.00" font-size="19" fill="#00776A" text-anchor="start" font-weight="650">D+Z</text>
+<text x="1129.00" y="179.00" font-size="20" fill="#00776A" text-anchor="end" font-weight="700">76.25%</text>
+<polyline points="891.00,211.50 903.00,211.50 927.00,218.00 935.00,218.00" fill="none" stroke="#B45612" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="947.00" y="225.00" font-size="19" fill="#B45612" text-anchor="start" font-weight="650">F-Lite</text>
+<text x="1129.00" y="225.00" font-size="20" fill="#B45612" text-anchor="end" font-weight="700">74.58%</text>
+<polyline points="891.00,224.50 903.00,224.50 927.00,264.00 935.00,264.00" fill="none" stroke="#365FBB" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="947.00" y="271.00" font-size="19" fill="#365FBB" text-anchor="start" font-weight="650">原生 RSI</text>
+<text x="1129.00" y="271.00" font-size="20" fill="#365FBB" text-anchor="end" font-weight="700">73.75%</text>
+<polyline points="891.00,309.00 903.00,309.00 927.00,352.00 935.00,352.00" fill="none" stroke="#735096" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="947.00" y="359.00" font-size="19" fill="#735096" text-anchor="start" font-weight="650">独立采样</text>
+<text x="1129.00" y="359.00" font-size="20" fill="#735096" text-anchor="end" font-weight="700">68.33%</text>
+<text x="111.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">1</text>
+<text x="189.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">2</text>
+<text x="267.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">3</text>
+<text x="345.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">4</text>
+<text x="423.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">5</text>
+<text x="501.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">6</text>
+<text x="579.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">7</text>
+<text x="657.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">8</text>
+<text x="735.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">9</text>
+<text x="813.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">10</text>
+<text x="891.00" y="470.00" font-size="18" fill="#182E43" text-anchor="middle" font-weight="600">11</text>
+<text x="43.00" y="470.00" font-size="17" fill="#506479" text-anchor="start" font-weight="400">轮次</text>
+<line x1="39.00" y1="492.00" x2="1128.00" y2="492.00" stroke="#DCE5ED" stroke-width="1"/>
+<text x="39.00" y="522.00" font-size="19" fill="#182E43" text-anchor="start" font-weight="650">各轮答对链数</text>
+<text x="203.00" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 1 轮</text>
+<text x="292.10" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 2 轮</text>
+<text x="381.20" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 3 轮</text>
+<text x="470.30" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 4 轮</text>
+<text x="559.40" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 5 轮</text>
+<text x="648.50" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 6 轮</text>
+<text x="737.60" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 7 轮</text>
+<text x="826.70" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 8 轮</text>
+<text x="915.80" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 9 轮</text>
+<text x="1004.90" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 10 轮</text>
+<text x="1094.00" y="521.00" font-size="16" fill="#506479" text-anchor="middle" font-weight="400">第 11 轮</text>
+<rect x="29.00" y="530.00" width="1102.00" height="34.00" fill="#F2F6F9" rx="4"/>
+<circle cx="50.00" cy="547.00" r="6.6" fill="#00776A" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="68.00" y="553.00" font-size="18" fill="#00776A" text-anchor="start" font-weight="650">D+Z</text>
+<text x="203.00" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">171</text>
+<text x="292.10" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">176</text>
+<text x="381.20" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">181</text>
+<text x="470.30" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">183</text>
+<text x="559.40" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">184</text>
+<text x="648.50" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">186</text>
+<text x="737.60" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">185</text>
+<text x="826.70" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">186</text>
+<text x="915.80" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">185</text>
+<text x="1004.90" y="554.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">186</text>
+<text x="1094.00" y="554.00" font-size="19" fill="#00776A" text-anchor="middle" font-weight="700">183</text>
+<polygon points="50.00,576.00 57.00,583.00 50.00,590.00 43.00,583.00" fill="#B45612" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="68.00" y="589.00" font-size="18" fill="#B45612" text-anchor="start" font-weight="650">F-Lite</text>
+<text x="203.00" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">171</text>
+<text x="292.10" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">171</text>
+<text x="381.20" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">171</text>
+<text x="470.30" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">170</text>
+<text x="559.40" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">170</text>
+<text x="648.50" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">175</text>
+<text x="737.60" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">175</text>
+<text x="826.70" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">176</text>
+<text x="915.80" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">175</text>
+<text x="1004.90" y="590.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">181</text>
+<text x="1094.00" y="590.00" font-size="19" fill="#B45612" text-anchor="middle" font-weight="700">179</text>
+<rect x="29.00" y="602.00" width="1102.00" height="34.00" fill="#F2F6F9" rx="4"/>
+<rect x="45.00" y="614.00" width="10" height="10" fill="#365FBB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="68.00" y="625.00" font-size="18" fill="#365FBB" text-anchor="start" font-weight="650">原生 RSI</text>
+<text x="203.00" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">171</text>
+<text x="292.10" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">174</text>
+<text x="381.20" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">175</text>
+<text x="470.30" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">176</text>
+<text x="559.40" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">177</text>
+<text x="648.50" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">177</text>
+<text x="737.60" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">177</text>
+<text x="826.70" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">177</text>
+<text x="915.80" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">177</text>
+<text x="1004.90" y="626.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">177</text>
+<text x="1094.00" y="626.00" font-size="19" fill="#365FBB" text-anchor="middle" font-weight="700">177</text>
+<polygon points="50.00,648.00 56.00,660.00 44.00,660.00" fill="#735096" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="68.00" y="661.00" font-size="18" fill="#735096" text-anchor="start" font-weight="650">独立采样</text>
+<text x="203.00" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">171</text>
+<text x="292.10" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">150</text>
+<text x="381.20" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">161</text>
+<text x="470.30" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">158</text>
+<text x="559.40" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">166</text>
+<text x="648.50" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">163</text>
+<text x="737.60" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">158</text>
+<text x="826.70" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">164</text>
+<text x="915.80" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">168</text>
+<text x="1004.90" y="662.00" font-size="19" fill="#182E43" text-anchor="middle" font-weight="450">154</text>
+<text x="1094.00" y="662.00" font-size="19" fill="#735096" text-anchor="middle" font-weight="700">164</text>
+</svg>
